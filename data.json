@@ -4,7 +4,7 @@
     "next_update": "2026-09-06",
     "update_notes": "2026-11-28: 14 项已核实更新 — MODEL Meta; MODEL MiniMax.val: 4.56 -> 4.91; MODEL Zhipu AI.val: 19.84 -> 21.63; MODEL Zhipu AI.uc: GLM-5.3、ZCode、AutoClaw -> GLM-5.4（Coding Plan）、ZCode与AutoClaw; APP Cognition.arr: 900 -> 1000; APP Cognition.valPending: None -> 75",
     "schema": 2,
-    "last_run": "2026-11-28",
+    "last_run": "2026-11-29",
     "stale_days": 120,
     "categories": {
       "coding": {
@@ -3249,7 +3249,7 @@
         "error": null
       },
       "openrouter": {
-        "at": "2026-11-23",
+        "at": "2026-11-29",
         "ok": true,
         "error": null,
         "weeks": 63,
@@ -8124,11 +8124,20 @@
       "nM": 17,
       "nA": 38,
       "nMrev": 12
+    },
+    {
+      "date": "2026-11-29",
+      "mARR": 150.43,
+      "aARR": 14.63,
+      "tok": 9273.8,
+      "nM": 17,
+      "nA": 38,
+      "nMrev": 12
     }
   ],
   "openrouter": {
-    "as_of": "2026-11-22",
-    "fetched": "2026-11-23",
+    "as_of": "2026-11-28",
+    "fetched": "2026-11-29",
     "wow_pct": 49.0,
     "weekly": [
       {
