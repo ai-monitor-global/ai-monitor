@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>AI Native App Monitor</title>
-<script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.js"></script>
+<script src="vendor/chart.js-4.4.1/chart.umd.js"></script>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#f5f5f3;color:#1a1a1a;font-size:13px}
@@ -15,6 +15,7 @@ body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;backgrou
 .warn{color:#b45309}
 .badge{font-size:11px;padding:5px 12px;border-radius:8px;border:1px solid #e5e7eb;background:#fff;color:#555;white-space:nowrap}
 .mtx{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin-bottom:20px}
+.chart-error{padding:24px 12px;color:#b45309;font-size:14px;line-height:1.6}
 .mc{background:#fff;border-radius:10px;padding:14px 16px;border:1px solid #e5e7eb}
 .mc-l{font-size:11px;color:#888;text-transform:uppercase;letter-spacing:.05em;margin-bottom:6px}
 .mc-v{font-size:20px;font-weight:600;font-variant-numeric:tabular-nums}
@@ -200,11 +201,30 @@ async function loadData(){
   renderHealth();
   buildChips();
   renderMtx();
-  renderCharts();
   renderProgress();
-  renderOpenRouter();
   renderDisclaimer();
   switchLayer("models");
+  // Optional charts must never prevent the tables or weekly report loading.
+  renderChartsSafely(renderCharts,["revChart","tokChart"]);
+  renderChartsSafely(renderOpenRouter,["orChart"]);
+}
+function renderChartsSafely(render,ids){
+  try{render();}
+  catch(err){
+    console.warn("图表绘制失败",err);
+    ids.forEach(id=>{
+      const canvas=document.getElementById(id);
+      if(!canvas) return;
+      canvas.hidden=true;
+      const parent=canvas.parentElement;
+      if(parent.querySelector(".chart-error")) return;
+      const message=document.createElement("p");
+      message.className="chart-error";
+      message.setAttribute("role","status");
+      message.textContent="图表暂时无法显示，数据列表和周报仍可查看。请刷新页面重试。";
+      parent.appendChild(message);
+    });
+  }
 }
 function renderBadge(){
   const m=meta(),runs=m.runs||{};
