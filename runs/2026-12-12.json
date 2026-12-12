@@ -1,0 +1,1775 @@
+{
+  "schema_version": 1,
+  "run_id": "2026-12-12",
+  "window_start": "2026-12-06",
+  "window_end": "2026-12-12",
+  "base_commit": "f0037940576d3e73a7257d77e1aba8a560c42d55",
+  "data_sha256": "476a0f3802c15211de30ca018fc5c0468ccdfb72fbe54139d7079fc846ba831c",
+  "model_label": "unreported",
+  "validated_at": "2026-12-12T07:22:26.237989+00:00",
+  "status": "validated_for_publication",
+  "publication_note": "This record proves validation only. Verify the remote commit and live Pages data separately.",
+  "result": {
+    "at": "2026-12-12",
+    "ok": true,
+    "error": null,
+    "applied": 13,
+    "rejected": 0,
+    "confirmed": 46,
+    "promoted": 2,
+    "queued": 1
+  },
+  "bundle": {
+    "schema_version": 1,
+    "run_id": "2026-12-12",
+    "window_start": "2026-12-06",
+    "window_end": "2026-12-12",
+    "changes": {
+      "pass": "routine-weekly",
+      "force": false,
+      "patches": [
+        {
+          "section": "apps",
+          "name": "Rogo",
+          "field": "arr",
+          "source": "Rogo 12月10日宣布ARR超过1亿美元，按已披露下界计100M USD；Reuters直接向公司确认，不用年初以来6倍推同比。 交叉材料：https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/；https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance",
+          "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html",
+          "as_of": "2026-12-10",
+          "conf": "high",
+          "new_value": 100
+        },
+        {
+          "section": "apps",
+          "name": "Rogo",
+          "field": "val",
+          "source": "12月10日路透及E轮领投方确认融资4亿美元已完成，成交估值37.5亿美元，取3.75B USD。 交叉材料：https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html；https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance",
+          "url": "https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/",
+          "as_of": "2026-12-10",
+          "conf": "high",
+          "new_value": 3.75
+        },
+        {
+          "section": "apps",
+          "name": "Higgsfield",
+          "field": "arr",
+          "source": "公司12月7日披露11月初运行速率已逾15亿美元；Sacra独立估算对照10月13.5亿美元。按最近4周实收×13，含点数消费，不代表已签年费。 交叉材料：https://sacra.com/c/higgsfield/",
+          "url": "https://higgsfield.ai/blog/higgsfield-1-5b-annualized-revenue-run-rate",
+          "as_of": "2026-12-07",
+          "conf": "high",
+          "new_value": 1500
+        },
+        {
+          "section": "apps",
+          "name": "Higgsfield",
+          "field": "valPending",
+          "source": "彭博经洛杉矶时报刊载：新一轮接近完成，拟估值约150亿美元；尚无交割公告，保留8月54亿美元原估值。",
+          "url": "https://www.latimes.com/business/story/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation-almost-tripling-in-four-months",
+          "as_of": "2026-12-07",
+          "conf": "medium",
+          "new_value": 15
+        },
+        {
+          "section": "models",
+          "name": "DeepSeek",
+          "field": "valPending",
+          "source": "路透12月10日向知情人士核实筹划上海IPO，目标2500亿美元；不动10月约900亿美元成交估值，不标已上市。",
+          "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+          "as_of": "2026-12-10",
+          "conf": "medium",
+          "new_value": 250
+        },
+        {
+          "section": "models",
+          "name": "Alibaba Qwen (通义千问)",
+          "field": "uc",
+          "source": "千问办公12月9日上线阿里视频模型HappyWan；Qwen4-Max仍是语言模型线。 交叉材料：https://help.aliyun.com/zh/model-studio/qwen4-max；https://www.caixin.com/2026-12-09/102513607.html",
+          "url": "https://docs.qwenwork.cn/release-notes/web",
+          "as_of": "2026-12-09",
+          "conf": "high",
+          "new_value": "Qwen4-Max、千问App与办公；办公接入HappyWan视频"
+        },
+        {
+          "section": "models",
+          "name": "MiniMax",
+          "field": "val",
+          "source": "12月11日Stock Analysis：港股0100市值802.2亿港元；当日收盘227.60 HKD，约3.5248亿股；1 USD=7.8301 HKD，折合10.2451B USD，四舍五入10.25。 交叉材料：https://www.investing.com/equities/minimax-group-inc；https://www.investing.com/currencies/usd-hkd-historical-data",
+          "url": "https://stockanalysis.com/quote/hkg/0100/",
+          "as_of": "2026-12-11",
+          "conf": "high",
+          "new_value": 10.25
+        },
+        {
+          "section": "models",
+          "name": "Zhipu AI",
+          "field": "val",
+          "source": "12月11日Stock Analysis：港股2513市值2035.2亿港元；独立报价417.40港元，约4.8759亿股。1 USD=7.8301 HKD，折合25.9920B USD。 交叉材料：https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data；https://www.investing.com/currencies/usd-hkd-historical-data",
+          "url": "https://stockanalysis.com/quote/hkg/2513/",
+          "as_of": "2026-12-11",
+          "conf": "high",
+          "new_value": 25.99
+        },
+        {
+          "section": "models",
+          "name": "OpenAI",
+          "field": "uc",
+          "source": "12月11日官方产品更新及路透报道GPT-6.3 Astra分批进入ChatGPT、Codex，更新原Astra型号。 交叉材料：https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+          "url": "https://help.openai.com/he-il/articles/6825453-chatgpt-release-notes",
+          "as_of": "2026-12-11",
+          "conf": "high",
+          "new_value": "GPT-6.3 Astra、GPT-6.2 Sol、ChatGPT与Codex"
+        },
+        {
+          "section": "models",
+          "name": "Anthropic",
+          "field": "val",
+          "source": "12月11日收盘市值约1.66万亿美元即1660B USD；收盘价121.68 USD与约136.8亿股交叉复算，保留行情源有效精度。 交叉材料：https://chartexchange.com/symbol/nasdaq-ant/historical/；https://stockanalysis.com/stocks/ant/statistics/",
+          "url": "https://stockanalysis.com/stocks/ant/market-cap/",
+          "as_of": "2026-12-11",
+          "conf": "high",
+          "new_value": 1660
+        },
+        {
+          "section": "apps",
+          "name": "Instinct",
+          "field": "uc",
+          "source": "CEO 12月10日确认开放移动端分发，用户仍需邀请，不把新入口写成全面开放。 交叉材料：https://www.thekeyword.co/news/instinct-ai-agent-app-transaction-cut",
+          "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs",
+          "as_of": "2026-12-10",
+          "conf": "high",
+          "new_value": "邀请制个人助理；可用短信、通话或iOS和Android App"
+        },
+        {
+          "section": "apps",
+          "name": "Meta Muse",
+          "field": "uc",
+          "source": "Meta欧盟上线公告及路透核实新增地区；原有市场和套餐继续，欧盟不直接套用美国价格。 交叉材料：https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+          "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu?trk=public_post_comment-text",
+          "as_of": "2026-12-07",
+          "conf": "high",
+          "new_value": "个人助理Muse扩至欧盟18岁以上；基础免费，可选订阅"
+        }
+      ],
+      "confirmations": [
+        {
+          "section": "models",
+          "name": "Alibaba Qwen (通义千问)",
+          "field": "parent",
+          "source": "阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+          "as_of": "2026-12-09",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Alibaba Qwen (通义千问)",
+          "field": "val",
+          "source": "阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+          "as_of": "2026-12-09",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Alibaba Qwen (通义千问)",
+          "field": "valPending",
+          "source": "阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+          "as_of": "2026-12-09",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Alibaba Qwen (通义千问)",
+          "field": "listed",
+          "source": "阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web",
+          "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+          "as_of": "2026-12-09",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Tencent Hunyuan (腾讯混元)",
+          "field": "parent",
+          "source": "腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+          "url": "https://huggingface.co/tencent/Hy4/blob/main/README_CN.md",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Tencent Hunyuan (腾讯混元)",
+          "field": "val",
+          "source": "腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+          "url": "https://huggingface.co/tencent/Hy4/blob/main/README_CN.md",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Tencent Hunyuan (腾讯混元)",
+          "field": "valPending",
+          "source": "腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+          "url": "https://huggingface.co/tencent/Hy4/blob/main/README_CN.md",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Tencent Hunyuan (腾讯混元)",
+          "field": "listed",
+          "source": "腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+          "url": "https://huggingface.co/tencent/Hy4/blob/main/README_CN.md",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Tencent Hunyuan (腾讯混元)",
+          "field": "uc",
+          "source": "腾讯云与模型卡核对混元Hy4 / Hy4-flash，元宝产品仍可访问。 交叉材料：https://huggingface.co/tencent/Hy4/blob/main/README_CN.md；https://yuanbao.tencent.com/",
+          "url": "https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "arr",
+          "source": "CEO访谈披露收入运行速率突破10亿美元，与Sacra在11月的估计交叉；保留1000M USD。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
+          "as_of": "2026-11-17",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "val",
+          "source": "路透8月24日报道：前次已完成200亿美元；讨论中的300亿美元以上不当成交。后续公司资料未证实交割。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://www.reuters.com/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/",
+          "as_of": "2026-08-24",
+          "conf": "medium"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "valPending",
+          "source": "路透8月24日报道：前次已完成200亿美元；讨论中的300亿美元以上不当成交。后续公司资料未证实交割。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://www.reuters.com/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/",
+          "as_of": "2026-08-24",
+          "conf": "medium"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "uc",
+          "source": "企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://www.perplexity.ai/enterprise",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "cat",
+          "source": "企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://www.perplexity.ai/enterprise",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "biz",
+          "source": "企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://www.perplexity.ai/enterprise",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "field": "stage",
+          "source": "企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://www.perplexity.ai/enterprise",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "field": "arr",
+          "source": "9月24日公司向TechCrunch确认年化收入6亿美元，Sacra交叉核对；未把项目数当使用人数。 交叉材料：https://sacra.com/c/lovable/",
+          "url": "https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/",
+          "as_of": "2026-09-24",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "field": "val",
+          "source": "公司8月12日公布完成C轮融资；独立采访确认成交估值133亿美元。 交叉材料：https://techcrunch.com/2026/08/12/lovable-confirms-new-13-3b-valuation-raises-another-400m/",
+          "url": "https://lovable.dev/blog/series-c?trk=public_post_comment-text",
+          "as_of": "2026-08-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "field": "uc",
+          "source": "自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text",
+          "url": "https://claude.com/customers/lovable?via=gptforthat",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "field": "cat",
+          "source": "自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text",
+          "url": "https://claude.com/customers/lovable?via=gptforthat",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "field": "biz",
+          "source": "自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text",
+          "url": "https://claude.com/customers/lovable?via=gptforthat",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "field": "stage",
+          "source": "自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text",
+          "url": "https://claude.com/customers/lovable?via=gptforthat",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Replit",
+          "field": "val",
+          "source": "Replit 3月11日宣布D轮完成、估值90亿美元，TechCrunch同日交叉核实。 交叉材料：https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://replit.com/blog/replit-raises-400-million-dollars",
+          "as_of": "2026-03-11",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Replit",
+          "field": "uc",
+          "source": "Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://replit.com/blog/introducing-replit-missions",
+          "as_of": "2026-11-17",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Replit",
+          "field": "cat",
+          "source": "Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://replit.com/blog/introducing-replit-missions",
+          "as_of": "2026-11-17",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Replit",
+          "field": "stage",
+          "source": "Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://replit.com/blog/introducing-replit-missions",
+          "as_of": "2026-11-17",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Replit",
+          "field": "biz",
+          "source": "Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block",
+          "url": "https://replit.com/blog/introducing-replit-missions",
+          "as_of": "2026-11-17",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "MiniMax",
+          "field": "listed",
+          "source": "港交所0100仍交易，已核对12月11日行情。 交叉材料：https://www.investing.com/equities/minimax-group-inc",
+          "url": "https://stockanalysis.com/quote/hkg/0100/",
+          "as_of": "2026-12-11",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "MiniMax",
+          "field": "region",
+          "source": "运营总部上海，维持CN。",
+          "url": "https://stockanalysis.com/quote/hkg/0100/company/",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "MiniMax",
+          "field": "arrg",
+          "source": "2026年上半年报披露公司总收入同比283.1%；收入同比字段保留半年度财务同比，不用其推算当前API ARR。",
+          "url": "https://www.yicai.com/news/103335505.html",
+          "as_of": "2026-08-26",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Zhipu AI",
+          "field": "listed",
+          "source": "港交所2513仍交易，核对12月11日收盘。 交叉材料：https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data",
+          "url": "https://stockanalysis.com/quote/hkg/2513/",
+          "as_of": "2026-12-11",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Zhipu AI",
+          "field": "region",
+          "source": "运营总部北京，维持CN。",
+          "url": "https://stockanalysis.com/quote/hkg/2513/company/",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Zhipu AI",
+          "field": "arrg",
+          "source": "2026半年度全公司财务收入同比399.7%；保留同比字段的历史报告期，不等于API同比。",
+          "url": "https://finance.sina.com.cn/tech/csj/2026-09-01/doc-iniqiatw4811029.shtml",
+          "as_of": "2026-09-01",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "OpenAI",
+          "field": "val",
+          "source": "已到账首笔约110亿美元按1.25万亿美元估值；同一估值的余下融资当时未完成。后续未读到整轮交割证明。 交叉材料：https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/",
+          "url": "https://www.latimes.com/business/story/2026-11-09/openai-closes-latest-funding-round-at-1-25-trillion-valuation",
+          "as_of": "2026-11-09",
+          "conf": "medium"
+        },
+        {
+          "section": "models",
+          "name": "OpenAI",
+          "field": "valPending",
+          "source": "已到账首笔约110亿美元按1.25万亿美元估值；同一估值的余下融资当时未完成。后续未读到整轮交割证明。 交叉材料：https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/",
+          "url": "https://www.latimes.com/business/story/2026-11-09/openai-closes-latest-funding-round-at-1-25-trillion-valuation",
+          "as_of": "2026-11-09",
+          "conf": "medium"
+        },
+        {
+          "section": "models",
+          "name": "Anthropic",
+          "field": "listed",
+          "source": "NASDAQ:ANT按12月11日交易状态复核。 交叉材料：https://chartexchange.com/symbol/nasdaq-ant/historical/",
+          "url": "https://stockanalysis.com/stocks/ant/market-cap/",
+          "as_of": "2026-12-11",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Anthropic",
+          "field": "region",
+          "source": "经营总部美国旧金山，维持US。",
+          "url": "https://stockanalysis.com/stocks/ant/company/",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Kimi (Moonshot)",
+          "field": "uc",
+          "source": "官方产品公告列Work、API；Hugging Face官方仓库现可读，列有Safetensors权重与文件。 交叉材料：https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+          "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro?trk=article-ssr-frontend-pulse_little-text-block",
+          "as_of": "2026-12-12",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Kimi (Moonshot)",
+          "field": "val",
+          "source": "华尔街日报及中文报道交叉核对最近私募估值500亿美元。新融资/上市尚未交割，仍是私募估值。 交叉材料：https://www.zhangtongshe.com/article/detail?id=104315 交叉材料：https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df",
+          "url": "https://www.straitstimes.com/business/moonshot-said-to-eye-hong-kong-ipo-in-early-2027-after-value-hits-us50-billion",
+          "as_of": "2026-10-06",
+          "conf": "medium"
+        },
+        {
+          "section": "models",
+          "name": "Kimi (Moonshot)",
+          "field": "region",
+          "source": "华尔街日报确认Moonshot是总部在北京的独立AI企业。 交叉材料：https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df",
+          "url": "https://www.straitstimes.com/business/moonshot-said-to-eye-hong-kong-ipo-in-early-2027-after-value-hits-us50-billion",
+          "as_of": "2026-10-06",
+          "conf": "high"
+        },
+        {
+          "section": "apps",
+          "name": "Instinct",
+          "field": "access",
+          "source": "创始人确认仍限邀请，手机App仅属分发扩展。",
+          "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs",
+          "as_of": "2026-12-10",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "MiniMax",
+          "field": "uc",
+          "url": "https://www.minimax.cn/",
+          "as_of": "2026-12-07",
+          "source": "官网列M4、海螺H3及H3 Image；MFlashKV技术说明与M4相符。 交叉材料：https://www.minimax.io/blog/mflashkv-open",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Zhipu AI",
+          "field": "uc",
+          "url": "https://zcode.z.ai/cn/docs/qa",
+          "as_of": "2026-12-12",
+          "source": "官方ZCode文档及AutoClaw实页同时验证GLM-5.4、Coding Plan与工具入口。 交叉材料：https://autoclaw.zhipuai.cn/blog/model/GLM-5.4/",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "Anthropic",
+          "field": "uc",
+          "url": "https://www.anthropic.com/news/models",
+          "as_of": "2026-12-09",
+          "source": "Anthropic官方模型目录与发布文件核验Fable/Mythos 5.2；Google正式文档亦列Opus 5.5。 交叉材料：https://www.anthropic.com/claude-fable-and-mythos-5-2；https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+          "conf": "high"
+        },
+        {
+          "section": "models",
+          "name": "OpenAI",
+          "field": "region",
+          "as_of": "2026-11-17",
+          "conf": "high",
+          "source": "11月17日公开材料确认美国旧金山经营总部。",
+          "url": "https://content.govdelivery.com/attachments/ORDOJ/2026/11/17/file_attachments/3860947/2026.11.17%20Oregon%20OpenAI%20Complaint%20FINAL.pdf#page=6"
+        },
+        {
+          "section": "models",
+          "name": "Kimi (Moonshot)",
+          "field": "listed",
+          "as_of": "2026-10-06",
+          "conf": "medium",
+          "source": "WSJ披露秘密递表，仍为非上市状态；核验至本轮未见开始交易公告。 交叉材料：https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df",
+          "url": "https://www.straitstimes.com/business/moonshot-said-to-eye-hong-kong-ipo-in-early-2027-after-value-hits-us50-billion"
+        }
+      ],
+      "candidates": [
+        {
+          "aiNative": true,
+          "independent": true,
+          "stage": "scale",
+          "biz": "B2C+B2B",
+          "arrg": "",
+          "mau": "",
+          "maug": "",
+          "name": "Meshy",
+          "uc": "Meshy Studio：文字或图像生成可用3D资产",
+          "cat": "creative",
+          "ti": "high",
+          "arr": 100,
+          "val": "1.5",
+          "ownModel": {
+            "status": "primary",
+            "token_share": "",
+            "models": [
+              "Meshy 7.1"
+            ]
+          },
+          "as_of": "2026-09-30",
+          "conf": "high",
+          "url": "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html",
+          "why": "独立3D生成应用；自身收入跨过正式门槛，非母公司或其他3D工具的收入。",
+          "source": "公司9月30日披露ARR过1亿美元，取下界100M USD；公司及行业报告核对7月已完成估值15亿美元B轮。本公司训练3D模型；15M注册及100M生成资产均不写成MAU。 交叉材料：https://dealroom.co/news/158079-meshy-hits-100m-arr-first-ai-3d-firm-to-reach-milestone/；https://www.drakestar.com/hubfs/Research/GAMING/Drake%20Star%20Global%20Gaming%20Report%20Q3%202026.pdf#page=8；https://www.prnewswire.com/news-releases/meshy-raises-nearly-400-million-at-a-1-5-billion-valuation-the-largest-round-to-date-in-ai-3d-302828384.html"
+        },
+        {
+          "aiNative": true,
+          "independent": true,
+          "stage": "scale",
+          "biz": "B2C+B2B",
+          "arrg": "",
+          "mau": "",
+          "maug": "",
+          "name": "Emergent",
+          "uc": "对话式智能体开发、测试与部署应用",
+          "cat": "coding",
+          "ti": "ultra",
+          "arr": 99.6,
+          "val": "0.3",
+          "ownModel": {
+            "status": "unknown",
+            "token_share": "",
+            "models": [
+              "Anthropic Claude（外部）"
+            ]
+          },
+          "as_of": "2026-03-30",
+          "conf": "medium",
+          "url": "https://www.moneycontrol.com/news/business/startup/many-varied-ways-arr-is-measured-nowadays-but-cash-collections-are-indisputable-vinod-khosla-backs-ai-portfolio-company-emergent-13874020.html",
+          "why": "独立AI原生应用开发工具，单月实收年化达到收入门槛；含按量点数，不代表合同ARR。",
+          "source": "3月30日CEO向Moneycontrol披露月度实收8.3M USD×12=99.6M，投资人核对收款口径；AWS六月回顾达100M。含按量消费，不是全额续约合同。1月完成估值0.3B USD融资。已知使用第三方Claude，未披露是否自训或自训推理占比。 交叉材料：https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html/amp；https://aws.amazon.com/aws-startups/learn/from-yc-to-aws-how-emergent-hit-100m-usd-annualized-revenue-in-8-months/；https://techcrunch.com/2026/01/20/indian-vibe-coding-startup-emergent-raises-70m-at-300m-valuation-from-softbank-khosla-ventures/?trk=article-ssr-frontend-pulse_little-text-block；https://claude.com/customers/emergent；https://help.emergent.sh/the-universal-llm-key"
+        },
+        {
+          "aiNative": true,
+          "independent": true,
+          "stage": "growth",
+          "biz": "B2C+B2B",
+          "arrg": "",
+          "mau": "",
+          "maug": "",
+          "name": "Tripo",
+          "uc": "VAST（三启万物）旗下Tripo Studio生成3D模型",
+          "cat": "creative",
+          "ti": "high",
+          "arr": 12,
+          "val": "",
+          "ownModel": {
+            "status": "primary",
+            "token_share": "",
+            "models": [
+              "Tripo P2.0"
+            ]
+          },
+          "as_of": "2025-09-08",
+          "conf": "medium",
+          "url": "https://tollbit.forbes.com/sites/charliefink/2025/09/08/tripo-grows-3d-ai-business-eyes-consumer-future-with-3d-tiktok/",
+          "why": "历史收入越过灰区线；2026年6月披露已交割估值超过10亿美元，只知下界。最近B/B+未披露投后、近20亿美元仅为曾拟议估值；无证据达到正式门槛。",
+          "source": "Forbes 2025年9月8日披露ARR超过12M USD；2026年10月行业报道仅交叉印证千万美元历史量级，未取得更近期ARR。30亿元人民币是融资额，不作为估值。 交叉材料：https://finance.sina.com.cn/jjxw/2026-10-25/doc-iniwmtkt6368364.shtml；https://www.fortunetimes.sg/cn/?p=58942；https://www.wsj.com/tech/ai/alibaba-backed-ai-startup-vast-seeks-fresh-capital-eyes-ipo-f450ef1a；https://www.hengxucapital.com/index.php?c=show&id=729"
+        }
+      ],
+      "retire": [],
+      "ai_progress": {
+        "enterprise": [
+          {
+            "title": "金融机构采购：Rogo的ARR超过1亿美元",
+            "summary": "Rogo向路透确认已服务逾500家金融机构；第四季度的融资和经常性收入为部署规模提供两个可核对指标。",
+            "date": "2026-12-10",
+            "source": "Reuters；Rogo E轮公告",
+            "url": "https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/",
+            "company": "Rogo",
+            "example": "客户包括高盛、摩根大通；客户机构数量不等于付费个人数。"
+          },
+          {
+            "title": "从问答转向交付：Gemini企业智能体扩至全球",
+            "summary": "企业可在Workspace内调度多步任务，连接内部和外部数据。部署范围扩大尚不能直接推成付费席位或新增收入。",
+            "date": "2026-12-09",
+            "source": "Google / Sundar Pichai",
+            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+            "company": "Google、AirAsia Next、Logitech",
+            "example": "AirAsia Next把BigQuery、代码库和Workspace接在一起，让工程师把实时数据转为修复和报告。"
+          },
+          {
+            "title": "Coforge将现有工程人才编入AI交付团队",
+            "summary": "Coforge公告成立Cereleon，把逾1600名现有工程师和架构师集中用于企业生产部署；这是组织重组人数，不是新增招聘或客户数。",
+            "date": "2026-12-07",
+            "source": "Coforge向印度国家证券交易所披露",
+            "url": "https://nsearchives.nseindia.com/corporate/COFORGE_07122026112137_IntimationofPressReleasellDecember072026signed.pdf#page=2",
+            "company": "Coforge",
+            "example": "现场工程师识别用例，专门团队负责把试点扩到跨系统工作流。"
+          }
+        ],
+        "models": [
+          {
+            "title": "GPT-6.3 Astra开始进入ChatGPT与Codex",
+            "summary": "新版把长任务编程、视觉设计与分析作为主要改进；用户分批获得。长任务执行是产品能力，不等于所有场景成本或准确率改善。",
+            "date": "2026-12-11",
+            "source": "OpenAI产品更新；Reuters",
+            "url": "https://help.openai.com/he-il/articles/6825453-chatgpt-release-notes",
+            "kind": "sota"
+          },
+          {
+            "title": "HappyWan接入千问办公，延长单次可生成视频",
+            "summary": "官方称最长一次45秒，并支持多种参考素材及按时间点编辑。此为厂商披露的生成上限，不是跨厂商独立质量榜。",
+            "date": "2026-12-09",
+            "source": "千问办公更新；财新",
+            "url": "https://docs.qwenwork.cn/release-notes/web",
+            "kind": "sota"
+          },
+          {
+            "title": "M4推理实测：KV缓存从高带宽内存转向SSD",
+            "summary": "MiniMax公布MFlashKV；在其M4测试中，每输出token耗时可与全HBM基线相近。99.4%的差异指每GB缓存介质价格，不能外推为整次推理降本。",
+            "date": "2026-12-07",
+            "source": "MiniMax Research",
+            "url": "https://www.minimax.io/blog/mflashkv-open",
+            "kind": "eval"
+          }
+        ],
+        "infra_invest": [
+          {
+            "title": "定制加速芯片：Broadcom上调2027财年指引",
+            "summary": "AI半导体FY2026第四季收入223亿美元、同比245%；管理层把FY2027预测从1150亿上调至1250亿美元。",
+            "date": "2026-12-09",
+            "source": "Reuters；Broadcom业绩公告",
+            "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+            "layer": "定制加速芯片及互联",
+            "players": [
+              "Broadcom"
+            ],
+            "thesis": "实际收入说明需求已兑现一部分；下一财年收入仍依赖客户按期交付与验收。"
+          },
+          {
+            "title": "机房交付：Nscale因融资暂停西弗吉尼亚项目施工",
+            "summary": "路透报道施工暂停；Dell为设备及融资合作方，初始租期付款额约25.4亿美元。该金额是租期义务，不是本季销售，也不是全部工程损失。",
+            "date": "2026-12-11",
+            "source": "Reuters",
+            "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/",
+            "layer": "数据中心项目融资、服务器租赁",
+            "players": [
+              "Nscale",
+              "Dell Financial Services"
+            ],
+            "thesis": "观察融资到账、供电和复工早于把规划容量计为可用算力；设备商应收和租赁暴露也需跟踪。"
+          },
+          {
+            "title": "企业编排层：模型、权限和工具进入同一工作流",
+            "summary": "Google在Workspace中让企业智能体连接Jira、Microsoft 365等服务，并允许管理员选择额外模型。",
+            "date": "2026-12-09",
+            "source": "Google产品公告",
+            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+            "layer": "企业智能体编排与模型选择",
+            "players": [
+              "Google Workspace",
+              "Anthropic"
+            ],
+            "thesis": "采购方看重跨系统执行与治理；供应商可选不等于自动路由已带来增量收入。"
+          }
+        ],
+        "takeaway": "需求已有两类可以分别验证的信号：金融机构的订阅收入、芯片厂商已经确认的季度销售。新模型延长任务链会增加推理和缓存需求，但机房建设能否按期转为可用算力，仍受融资和交付约束。"
+      }
+    },
+    "coverage": {
+      "rotation": [
+        {
+          "section": "models",
+          "name": "Alibaba Qwen (通义千问)",
+          "checked_fields": [
+            "val",
+            "valPending",
+            "uc",
+            "listed",
+            "parent"
+          ],
+          "unverified_fields": [
+            "arr",
+            "arrg",
+            "tokM",
+            "tokG",
+            "region"
+          ],
+          "note": "核过Qwen4-Max、办公视频接入及阿里内嵌归属；阿里集团AI云收入和云增速不拆为单模型API收入；无可复算模型线月token、同比。"
+        },
+        {
+          "section": "models",
+          "name": "Tencent Hunyuan (腾讯混元)",
+          "checked_fields": [
+            "val",
+            "valPending",
+            "uc",
+            "listed",
+            "parent"
+          ],
+          "unverified_fields": [
+            "arr",
+            "arrg",
+            "tokM",
+            "tokG",
+            "region"
+          ],
+          "note": "腾讯产品与HY4模型卡支持内嵌归属；未获混元独立API收入、推理量和可比同比；云披露不能代替模型线。"
+        },
+        {
+          "section": "apps",
+          "name": "Perplexity",
+          "checked_fields": [
+            "arr",
+            "val",
+            "valPending",
+            "uc",
+            "cat",
+            "stage",
+            "biz"
+          ],
+          "unverified_fields": [
+            "arrg",
+            "listed",
+            "parent",
+            "mau",
+            "maug",
+            "ownModel",
+            "ti"
+          ],
+          "note": "年化收入、交割与洽谈估值分别比对。FT转述的1亿月活不符合本库MAU来源；没有可比活跃同比、当前自有模型份额和独立token强度测量。"
+        },
+        {
+          "section": "apps",
+          "name": "Lovable",
+          "checked_fields": [
+            "arr",
+            "val",
+            "uc",
+            "cat",
+            "stage",
+            "biz"
+          ],
+          "unverified_fields": [
+            "valPending",
+            "arrg",
+            "listed",
+            "parent",
+            "mau",
+            "maug",
+            "ownModel",
+            "ti"
+          ],
+          "note": "公司与独立报道交叉核对年化和C轮。项目累计量不能当MAU，模型供应商案例不足以确证所有流量，无可比同比/活跃。"
+        },
+        {
+          "section": "apps",
+          "name": "Replit",
+          "checked_fields": [
+            "val",
+            "uc",
+            "cat",
+            "stage",
+            "biz"
+          ],
+          "unverified_fields": [
+            "arr",
+            "valPending",
+            "arrg",
+            "listed",
+            "parent",
+            "mau",
+            "maug",
+            "ownModel",
+            "ti"
+          ],
+          "note": "较近收入仅单一估计与IPO目标；不更新或确认5.25亿美元或增长1775%。已确认D轮估值、Missions开发产品及商业范围；无去重活跃或自有份额。"
+        },
+        {
+          "section": "models",
+          "name": "MiniMax",
+          "checked_fields": [
+            "val",
+            "arrg",
+            "uc",
+            "listed",
+            "region"
+          ],
+          "unverified_fields": [
+            "arr",
+            "valPending",
+            "parent",
+            "tokM",
+            "tokG"
+          ],
+          "note": "港股收盘及汇率独立复算；H1集团收入同比与当前API年化分开。M4及海螺图像、视频产品实际在售。token没有可比独立当前披露。"
+        },
+        {
+          "section": "models",
+          "name": "Zhipu AI",
+          "checked_fields": [
+            "val",
+            "arrg",
+            "uc",
+            "listed",
+            "region"
+          ],
+          "unverified_fields": [
+            "arr",
+            "valPending",
+            "parent",
+            "tokM",
+            "tokG"
+          ],
+          "note": "分开港股市值、H1全公司同比和MaaS口径。旧的开放平台含套餐不能径直当当前API年化；token无同口径新数。"
+        },
+        {
+          "section": "models",
+          "name": "OpenAI",
+          "checked_fields": [
+            "val",
+            "valPending",
+            "uc",
+            "region"
+          ],
+          "unverified_fields": [
+            "arr",
+            "arrg",
+            "listed",
+            "parent",
+            "tokM",
+            "tokG"
+          ],
+          "note": "确认Astra新型号、估值首笔交割和余款区别。11月底500亿美元是混合订阅和用量的年化，非API单项；总量流量不能折成同口径推理token。"
+        },
+        {
+          "section": "models",
+          "name": "Anthropic",
+          "checked_fields": [
+            "val",
+            "uc",
+            "listed",
+            "region"
+          ],
+          "unverified_fields": [
+            "arr",
+            "valPending",
+            "arrg",
+            "parent",
+            "tokM",
+            "tokG"
+          ],
+          "note": "官网及市场数据确认现行产品、上市交易与市值；SEC 10月810亿美元为订阅及用量组合，不能确认旧表1000亿美元为API单项；未取得同口径增长及token。"
+        },
+        {
+          "section": "models",
+          "name": "Kimi (Moonshot)",
+          "checked_fields": [
+            "val",
+            "uc",
+            "listed",
+            "region"
+          ],
+          "unverified_fields": [
+            "arr",
+            "valPending",
+            "arrg",
+            "parent",
+            "tokM",
+            "tokG"
+          ],
+          "note": "官方模型权重、Work/API已核实；秘密递表不等于上市。已报道年化10亿及年底20亿美元目标均与单独API实收不同。"
+        }
+      ],
+      "queue": {
+        "status": "completed",
+        "note": "prepare返回0条存量仲裁；未用逐条force、未过期或删除任何旧条目。"
+      },
+      "incremental": {
+        "status": "completed",
+        "note": "逐名检索运行前所有55个未退休实体（17家模型、38款应用）12月6日至12日的动态；与基准记录、拟议交易、待审批和纯转载分开。12月11日Character.AI仍须法院批准，Cresta尚无交割证据，均不改parent/retired。新闻索引无法证明毫无变动。",
+        "searched": [
+          "OpenAI",
+          "Anthropic",
+          "Google Gemini",
+          "xAI",
+          "Kimi (Moonshot)",
+          "MiniMax",
+          "Zhipu AI",
+          "Mistral AI",
+          "Cohere",
+          "01.AI",
+          "DeepSeek",
+          "Doubao (ByteDance)",
+          "Alibaba Qwen (通义千问)",
+          "Meta (Llama)",
+          "Amazon Nova",
+          "Baidu (ERNIE)",
+          "Tencent Hunyuan (腾讯混元)",
+          "Cursor",
+          "Perplexity",
+          "Character.ai",
+          "ElevenLabs",
+          "Midjourney",
+          "Runway",
+          "Harvey",
+          "Glean",
+          "Gamma",
+          "HeyGen",
+          "Suno",
+          "Writer",
+          "Sierra",
+          "Granola",
+          "Cognition",
+          "Luma AI",
+          "Speak",
+          "Abridge",
+          "Ideogram",
+          "Descript",
+          "Legora",
+          "OpenEvidence",
+          "Lovable",
+          "Cresta",
+          "Clay",
+          "AlphaSense",
+          "Synthesia",
+          "Manus",
+          "Replit",
+          "Mercor",
+          "Ambience Healthcare",
+          "Decagon",
+          "Rogo",
+          "Abnormal AI",
+          "Instinct",
+          "Meta Muse",
+          "OpenClaw",
+          "Higgsfield"
+        ]
+      },
+      "discovery": {
+        "status": "not_due",
+        "note": "本周不是月度普查窗口；另按指定清单核对独立应用和同源量级，查重主表、候选和母公司别名。对满足门槛者走discover闸门。"
+      },
+      "progress": {
+        "status": "completed",
+        "note": "本期实际核实企业应用3条、模型及推理实测3条、基础设施3条。对厂商标注的性能上限、实际收入和未来预测分开。"
+      },
+      "watchlist": [
+        {
+          "product": "Orca",
+          "owner_aliases": [
+            "Stably AI",
+            "stablyai/orca",
+            "dev.orca.app"
+          ],
+          "disposition": "继续观察",
+          "observations": [
+            {
+              "scope": "OpenPick记录的GitHub stars；非活跃开发者",
+              "from": "2026-12-05",
+              "to": "2026-12-12T06:00:00Z",
+              "prior": 156870,
+              "current": 176254,
+              "delta": 19384,
+              "percent": 12.36
+            },
+            {
+              "scope": "GitHub API同日截面；不与OpenPick截面拼算周差",
+              "as_of": "2026-12-12T07:08:00Z",
+              "stars": 176345,
+              "forks": 11342
+            },
+            {
+              "scope": "Google Play dev.orca.app 同一商品页页首，仅建可比基线",
+              "as_of": "2026-12-12",
+              "downloads_band": "10K+",
+              "rating": 5,
+              "reviews": 277
+            }
+          ],
+          "missing": "无去重活跃开发者、同期留存、付费团队数或Orca单品收入。不同Android包、地区及评论筛选不可比；不取Stably测试业务收入。",
+          "sources": [
+            "https://orca.dev/",
+            "https://github.com/stablyai/orca",
+            "https://openpick.ing/r/orca",
+            "https://play.google.com/store/apps/details?id=dev.orca.app",
+            "https://api.github.com/repos/stablyai/orca"
+          ]
+        },
+        {
+          "product": "Tripo / Meshy",
+          "owner_aliases": [
+            "VAST（三启万物）/Tripo Studio",
+            "Meshy AI / 太极图形"
+          ],
+          "disposition": "Tripo候选；Meshy入正式池",
+          "observations": [
+            {
+              "scope": "非凡产研，两家公司均为同源网站月活（万人）；百分比由两个已取整月值计算；不是网站访问次数或全产品MAU",
+              "from": "2026-09",
+              "to": "2026-10",
+              "Tripo": {
+                "prior": 286,
+                "current": 622,
+                "percent": 117.5
+              },
+              "Meshy": {
+                "prior": 743,
+                "current": 699,
+                "percent": -5.9
+              }
+            },
+            {
+              "scope": "Meshy 9月30日正式披露的累计交付，与Web活跃分开",
+              "registered": ">1500万人",
+              "generated_3d_assets": ">1亿件"
+            }
+          ],
+          "missing": "未核到更新的同源成对Web MAU；不把网站订阅收入估计或累计3D交付量写入ARR。Tripo的融资金额与估值分开。",
+          "sources": [
+            "https://www.ffcap.cn/research/20261111a0c74o00",
+            "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html",
+            "https://tollbit.forbes.com/sites/charliefink/2025/09/08/tripo-grows-3d-ai-business-eyes-consumer-future-with-3d-tiktok/",
+            "https://www.hengxucapital.com/index.php?c=show&id=729",
+            "https://www.wsj.com/tech/ai/alibaba-backed-ai-startup-vast-seeks-fresh-capital-eyes-ipo-f450ef1a"
+          ]
+        },
+        {
+          "product": "Emergent",
+          "owner_aliases": [
+            "Emergent Labs",
+            "Emergent.sh"
+          ],
+          "disposition": "新增正式应用",
+          "observations": [
+            {
+              "as_of": "2026-03-30",
+              "scope": "月度现金收入约830万美元×12，约9960万美元年化；含消费点数，非全部合同订阅。2025年12月曾报道2500万美元年化、2026年2月约1亿美元。",
+              "prior_period_source": "https://sacra.com/c/emergent/"
+            }
+          ],
+          "missing": "不把累计用户或已生成应用数写成活跃开发者，最新12月ARR未知。",
+          "sources": [
+            "https://www.moneycontrol.com/news/business/startup/many-varied-ways-arr-is-measured-nowadays-but-cash-collections-are-indisputable-vinod-khosla-backs-ai-portfolio-company-emergent-13874020.html",
+            "https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html/amp",
+            "https://aws.amazon.com/aws-startups/learn/from-yc-to-aws-how-emergent-hit-100m-usd-annualized-revenue-in-8-months/",
+            "https://techcrunch.com/2026/01/20/indian-vibe-coding-startup-emergent-raises-70m-at-300m-valuation-from-softbank-khosla-ventures/?trk=article-ssr-frontend-pulse_little-text-block",
+            "https://sacra.com/c/emergent/"
+          ]
+        },
+        {
+          "product": "T3 Code",
+          "owner_aliases": [
+            "pingdotgg/t3code",
+            "T3 Code"
+          ],
+          "disposition": "继续观察",
+          "observations": [
+            {
+              "scope": "Rising同源GitHub关注度",
+              "from": "2026-12-06",
+              "to": "2026-12-11",
+              "stars": [
+                91024,
+                97022
+              ],
+              "forks": [
+                15679,
+                16496
+              ],
+              "stars_delta": 5998
+            },
+            {
+              "scope": "官方GitHub API当日截面",
+              "as_of": "2026-12-12T07:08:00Z",
+              "stars": 97358,
+              "forks": 16541
+            }
+          ],
+          "missing": "无同口径活跃、留存、付费或单品收入。",
+          "sources": [
+            "https://rising.dev/gh/pingdotgg/t3code/",
+            "https://api.github.com/repos/pingdotgg/t3code"
+          ]
+        },
+        {
+          "product": "Zapia",
+          "owner_aliases": [
+            "Zapia",
+            "BrainLogic AI"
+          ],
+          "disposition": "继续观察",
+          "observations": [
+            {
+              "scope": "公司累计加入/使用人数表述，未限定活跃期间；年月不构成同周新增",
+              "jun24": ">700万人",
+              "oct09": ">800万人",
+              "dec12_store_description": ">1000万人"
+            }
+          ],
+          "missing": "商店开发者描述不等于MAU或安装数；无同口径7日增量、可核实收入。",
+          "sources": [
+            "https://zapia.com/blog/the-ai-thats-already-won-over-more-than-7-million-people-is-now-crossing-the-atlantic.?lang=en",
+            "https://startups.com.br/negocios/inteligencia-artificial/como-esta-a-zapia-depois-das-mudancas-nas-regras-do-whatsapp/?trk=article-ssr-frontend-pulse_little-text-block",
+            "https://play.google.com/store/apps/details?gl=BR&id=com.brainlogic.zapia"
+          ]
+        },
+        {
+          "product": "MyClaw",
+          "owner_aliases": [
+            "MyClaw.ai",
+            "托管OpenClaw服务，非开源项目自身"
+          ],
+          "disposition": "继续观察",
+          "observations": [
+            {
+              "as_of": "2026-12-01",
+              "scope": "公司披露七个月累计注册逾110万；本周没有第二个同口径点"
+            }
+          ],
+          "missing": "无独立去重MAU/DAU、留存或本品实收，不能用注册数、托管集成或上游stars推算。",
+          "sources": [
+            "https://aisecret.us/the-worlds-first-agent-platform-hits-1-1-million-users-in-seven-months/",
+            "https://www.wboc.com/online_features/press_releases/the-worlds-first-agent-platform-hits-1-1-million-users-in-seven-months/article_3e3e5dfd-de51-5fdf-88ed-5101dcc8e83f.html"
+          ]
+        },
+        {
+          "product": "腾讯 WorkBuddy",
+          "owner_aliases": [
+            "Tencent",
+            "腾讯云WorkBuddy"
+          ],
+          "disposition": "平台产品对照，不作独立公司正式入池",
+          "observations": [
+            {
+              "scope": "QuestMobile典型办公Agent合计月活，二手发布；单位万人，WorkBuddy本身两月渠道数不变",
+              "from": "2026-09",
+              "to": "2026-10",
+              "prior": 3235.3,
+              "current": 3666.5,
+              "percent": 13.3,
+              "publication_date": "2026-12-08"
+            }
+          ],
+          "missing": "合计口径含平台入口，不作为独立App实收或可与其他产品全口径互比的MAU。",
+          "sources": [
+            "https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30715544.html"
+          ]
+        }
+      ],
+      "assistant_turning_points": {
+        "access": "Meta Muse欧盟18+放开为地域扩张，原为ga；Instinct上线iOS和Android仍限邀请；OpenClaw仍是开源可自托管供给。没有核实池内产品从invite/waitlist转ga。",
+        "first_price": "未核实个人助理首次公开收费。Instinct消费者继续免费，探索按商家成交分成；Meta欧盟为免费加可选订阅；Manus已有套餐。",
+        "base_model": "未核实首次披露自有基座或可量化自有token份额；OpenClaw可选模型不等于新自研基座。"
+      }
+    },
+    "evidence": [
+      {
+        "url": "https://help.aliyun.com/zh/model-studio/qwen4-max",
+        "note": "Qwen4-Max正式模型及API",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://docs.qwenwork.cn/release-notes/web",
+        "note": "12月9日千问办公接入HappyWan",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://www.caixin.com/2026-12-09/102513607.html",
+        "note": "财新确认12月8日阿里发布HappyWan",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://huggingface.co/tencent/Hy4/blob/main/README_CN.md",
+        "note": "腾讯官方混元Hy4模型卡",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+        "note": "腾讯云混元与其他供应商目录",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://dealroom.co/news/173438-perplexity-crosses-1b-annual-run-rate/",
+        "note": "11月CEO披露10亿美元收入年化",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block",
+        "note": "独立估计11月收入年化10亿美元",
+        "read_at": "2026-12-12T07:16:22.017Z"
+      },
+      {
+        "url": "https://www.reuters.com/technology/nvidia-discusses-perplexity-investment-30-billion-plus-valuation-information-2026-08-24/",
+        "note": "8月拟议估值逾300亿美元，前轮已交割200亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.perplexity.ai/enterprise",
+        "note": "搜索、Comet、Computer的企业产品目录",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://au.investing.com/news/stock-market-news/perplexity-revenue-jumps-50-in-pivot-to-ai-agents-ft-93CH-4350759",
+        "note": "FT转述用户规模不满足仓库MAU来源要求",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/",
+        "note": "9月公司对TechCrunch确认6亿美元收入年化",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://sacra.com/c/lovable/",
+        "note": "Sacra对Lovable商业规模的估计及项目量区别",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://lovable.dev/blog/series-c?trk=public_post_comment-text",
+        "note": "8月12日C轮交割公告",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://techcrunch.com/2026/08/12/lovable-confirms-new-13-3b-valuation-raises-another-400m/",
+        "note": "独立报道确认C轮估值133亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://claude.com/customers/lovable?via=gptforthat",
+        "note": "自然语言生成软件，客户案例验证Claude依赖，未断定独家基座",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://replit.com/blog/replit-raises-400-million-dollars",
+        "note": "官方D轮交割、估值90亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block",
+        "note": "独立报道确认交割估值",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://replit.com/blog/introducing-replit-missions",
+        "note": "Missions自动执行云端软件开发任务",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://stockanalysis.com/quote/hkg/0100/",
+        "note": "12月11日0100收盘227.60港元、市值802.2亿港元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.investing.com/equities/minimax-group-inc",
+        "note": "独立核对MiniMax收盘价格",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://stockanalysis.com/quote/hkg/2513/",
+        "note": "12月11日2513市值2035.2亿港元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data",
+        "note": "独立核对智谱417.40港元收盘",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.investing.com/currencies/usd-hkd-historical-data",
+        "note": "12月11日USD/HKD收盘7.8301",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.yicai.com/news/103335505.html",
+        "note": "MiniMax半年度全公司收入同比283.1%，非API单项",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://finance.sina.com.cn/tech/csj/2026-09-01/doc-iniqiatw4811029.shtml",
+        "note": "智谱半年全公司同比399.7%，区分开放平台和API",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/",
+        "note": "部分交割110亿美元、估值1.25万亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.latimes.com/business/story/2026-11-09/openai-closes-latest-funding-round-at-1-25-trillion-valuation",
+        "note": "首笔到账与剩余募资区分",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://help.openai.com/he-il/articles/6825453-chatgpt-release-notes",
+        "note": "12月11日GPT-6.3 Astra进入ChatGPT及Codex",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/",
+        "note": "路透对Astra推出及长任务能力的独立报道",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.wsj.com/tech/ai/anthropic-ipo-openai-funding-a98add56",
+        "note": "11月底全公司年化500亿美元，未拆API",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://stockanalysis.com/stocks/ant/market-cap/",
+        "note": "12月11日ANT市值1.66万亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://chartexchange.com/symbol/nasdaq-ant/historical/",
+        "note": "ANT收盘121.68美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://stockanalysis.com/stocks/ant/statistics/",
+        "note": "股本约136.8亿",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.sec.gov/Archives/edgar/data/2130357/000162828026072949/anthropicpbc-fwpipowebsi.htm",
+        "note": "SEC披露10月约810亿美元为使用量及订阅合计",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df",
+        "note": "已递表、最近私募估值500亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.zhangtongshe.com/article/detail?id=104315",
+        "note": "年底20亿美元是公司整体目标，非已实现的API收入",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro?trk=article-ssr-frontend-pulse_little-text-block",
+        "note": "官方Work及API支持K3.1 Pro",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+        "note": "官方开源K3.1 Pro权重仓库",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html",
+        "note": "12月10日E轮完成，融资4亿美元、估值37.5亿美元，ARR超过1亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/",
+        "note": "路透向公司交叉核实融资、ARR和逾500家机构",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance",
+        "note": "领投方披露Rogo商业落地与交易",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://higgsfield.ai/blog/higgsfield-1-5b-annualized-revenue-run-rate",
+        "note": "12月7日公司披露11月初收入年化达到15亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://sacra.com/c/higgsfield/",
+        "note": "10月13.5亿、11月初15亿美元，滚动四周收入乘13含点数增购",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.latimes.com/business/story/2026-12-07/ai-video-startup-higgsfield-nears-15-billion-valuation-almost-tripling-in-four-months",
+        "note": "12月7日彭博经LA Times刊登：150亿美元是拟议估值，前轮交割54亿",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.reuters.com/world/china/deepseek-weighs-250-billion-ipo-valuation-filing-by-early-february-people-say-2026-12-10/",
+        "note": "拟IPO估值2500亿美元，10月交割约900亿",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs",
+        "note": "12月10日CEO谈移动App与消息渠道，仍限邀请",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.thekeyword.co/news/instinct-ai-agent-app-transaction-cut",
+        "note": "消费者免费、商家分成不等于首次个人定价或已实现ARR",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://about.fb.com/news/2026/12/meet-muse-your-personal-ai-agent-now-in-the-eu?trk=public_post_comment-text",
+        "note": "12月7日欧盟18岁以上可用，免费及可选订阅",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/",
+        "note": "路透交叉核验欧盟发布",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://docs.openclaw.ai/providers",
+        "note": "OpenClaw可配置多供应商目录",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://manus.im/pricing",
+        "note": "Manus已有定价页",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://docs.openclaw.ai/releases",
+        "note": "12月OpenClaw日常版本更新",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/meshy-surpasses-100-million-in-annual-recurring-revenue-growing-100x-in-under-two-years-302894078.html",
+        "note": "9月30日Meshy披露ARR过1亿美元、1500万累计注册、逾1亿生成模型；7月估值15亿",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://dealroom.co/news/158079-meshy-hits-100m-arr-first-ai-3d-firm-to-reach-milestone/",
+        "note": "Dealroom核对同一公告和自研7.1模型，非独立审计",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/meshy-raises-nearly-400-million-at-a-1-5-billion-valuation-the-largest-round-to-date-in-ai-3d-302828384.html",
+        "note": "7月B轮交割估值15亿美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.drakestar.com/hubfs/Research/GAMING/Drake%20Star%20Global%20Gaming%20Report%20Q3%202026.pdf#page=8",
+        "note": "投行季度行业报告核实Meshy融资",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html/amp",
+        "note": "CEO解释月度实收年化、按量点数非合同ARR，并披露融资估值",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.moneycontrol.com/news/business/startup/many-varied-ways-arr-is-measured-nowadays-but-cash-collections-are-indisputable-vinod-khosla-backs-ai-portfolio-company-emergent-13874020.html",
+        "note": "3月30日实收830万美元月度年化9960万美元，投资人谈收款",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://aws.amazon.com/aws-startups/learn/from-yc-to-aws-how-emergent-hit-100m-usd-annualized-revenue-in-8-months/",
+        "note": "AWS客户案例交叉核实八个月达1亿美元年化",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://claude.com/customers/emergent",
+        "note": "Claude客户案例确认Emergent使用其模型，无自有份额数据",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://techcrunch.com/2026/01/20/indian-vibe-coding-startup-emergent-raises-70m-at-300m-valuation-from-softbank-khosla-ventures/?trk=article-ssr-frontend-pulse_little-text-block",
+        "note": "1月20日7000万美元融资、3亿美元估值",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://tollbit.forbes.com/sites/charliefink/2025/09/08/tripo-grows-3d-ai-business-eyes-consumer-future-with-3d-tiktok/",
+        "note": "2025年9月8日Tripo历史ARR逾1200万美元",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.hengxucapital.com/index.php?c=show&id=729",
+        "note": "30亿元人民币是融资额，非投后估值",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.fortunetimes.sg/cn/?p=58942",
+        "note": "6月报告确认此前交割估值超过10亿美元，只作下界",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://finance.sina.com.cn/jjxw/2026-10-25/doc-iniwmtkt6368364.shtml",
+        "note": "10月行业报道交叉核实Meshy/Tripo历史收入",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.ffcap.cn/research/20261111a0c74o00",
+        "note": "同源Web月活9→10月Tripo 286→622万、Meshy 743→699万，非访问量",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/tripo-ai-announces-50-million-in-funding-and-new-models-for-production-ready-3d-generation-302724894.html",
+        "note": "VAST、Tripo同一产品；3月累计创作者、开发者及生成量",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://openpick.ing/r/orca",
+        "note": "12月12日快照176254 stars，七日净增19384",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://github.com/stablyai/orca",
+        "note": "Stably的开源Orca使用开发者已有订阅",
+        "read_at": "2026-12-12T07:16:22.018Z"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?id=dev.orca.app",
+        "note": "Google Play dev.orca.app页首1万+下载、5.0分、277条评价",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://rising.dev/gh/pingdotgg/t3code/",
+        "note": "12月6日91024 stars与15679 forks至11日97022和16496",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://aisecret.us/the-worlds-first-agent-platform-hits-1-1-million-users-in-seven-months/",
+        "note": "12月1日披露七个月累计注册超过110万，未披露活跃",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://www.wboc.com/online_features/press_releases/the-worlds-first-agent-platform-hits-1-1-million-users-in-seven-months/article_3e3e5dfd-de51-5fdf-88ed-5101dcc8e83f.html",
+        "note": "MyClaw服务商与开源OpenClaw的口径有别",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://zapia.com/blog/the-ai-thats-already-won-over-more-than-7-million-people-is-now-crossing-the-atlantic.?lang=en",
+        "note": "6月24日累计加入逾700万，无活跃周期",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://startups.com.br/negocios/inteligencia-artificial/como-esta-a-zapia-depois-das-mudancas-nas-regras-do-whatsapp/?trk=article-ssr-frontend-pulse_little-text-block",
+        "note": "10月9日累计用户逾800万，无活跃周期",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://play.google.com/store/apps/details?gl=BR&id=com.brainlogic.zapia",
+        "note": "12月12日商店开发者描述使用者逾1000万，非下载或MAU",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://cloud.ofweek.com/news/2026-12/ART-178808-8420-30715544.html",
+        "note": "QuestMobile办公Agent合计月活9月3235.3万至10月3666.5万，注意平台入口",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+        "note": "12月9日企业Gemini agent全球扩展及AirAsia、Logitech用例",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://nsearchives.nseindia.com/corporate/COFORGE_07122026112137_IntimationofPressReleasellDecember072026signed.pdf#page=2",
+        "note": "交易所公告：以现有逾1600名工程师及架构师组建Cereleon",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://www.minimax.io/blog/mflashkv-open",
+        "note": "12月7日开源MFlashKV：SSD每GB价格较HBM低约99.4%，非推理总成本",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://www.reuters.com/business/broadcom-forecasts-first-quarter-revenue-above-estimates-ai-demand-2026-12-09/",
+        "note": "12月9日路透：FY27 AI芯片收入预测从1150亿上调1250亿美元",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://www.prnewswire.com/news-releases/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend-302962491.html",
+        "note": "FY2026 Q4已实现AI半导体收入223亿美元，同比245%",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://www.reuters.com/business/dell-shares-slide-nscale-financing-woes-put-ai-data-center-project-hold-2026-12-11/",
+        "note": "12月11日融资问题使Nscale施工暂停；初始Dell设备租期付款25.4亿美元",
+        "read_at": "2026-12-12T07:16:22.019Z"
+      },
+      {
+        "url": "https://orca.dev/",
+        "note": "官网说明Orca的多代理开发产品定位，没有披露活跃开发者、留存或单品收入。",
+        "read_at": "2026-12-12T07:16:58.484Z"
+      },
+      {
+        "url": "https://yuanbao.tencent.com/",
+        "note": "腾讯元宝官方产品入口。",
+        "read_at": "2026-12-12T07:16:58.484Z"
+      },
+      {
+        "url": "https://stockanalysis.com/quote/hkg/0100/company/",
+        "note": "MiniMax总部上海，注册地不替代经营归属。",
+        "read_at": "2026-12-12T07:16:58.484Z"
+      },
+      {
+        "url": "https://stockanalysis.com/quote/hkg/2513/company/",
+        "note": "智谱总部北京。",
+        "read_at": "2026-12-12T07:16:58.484Z"
+      },
+      {
+        "url": "https://stockanalysis.com/stocks/ant/company/",
+        "note": "Anthropic美国旧金山。",
+        "read_at": "2026-12-12T07:16:58.484Z"
+      },
+      {
+        "url": "https://www.wsj.com/tech/ai/alibaba-backed-ai-startup-vast-seeks-fresh-capital-eyes-ipo-f450ef1a",
+        "note": "8月报道VAST接近20亿美元为拟议轮，并非交割证明。",
+        "read_at": "2026-12-12T07:19:08.843Z"
+      },
+      {
+        "url": "https://help.emergent.sh/the-universal-llm-key",
+        "note": "官方列44+模型和7家供应商，不能量化内部推理份额。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://autoclaw.zhipuai.cn/blog/model/GLM-5.4/",
+        "note": "官方AutoClaw已支持GLM-5.4。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://www.reuters.com/legal/litigation/characterai-may-have-chat-data-over-100-million-young-users-watchdog-says-2026-12-11/",
+        "note": "路透12月11日报道Character.AI将请求法庭批准，资产出售未交割。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://www.minimax.cn/",
+        "note": "官方完整产品线M4、H3与H3 Image。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://www.anthropic.com/news/models",
+        "note": "现行Anthropic模型目录与原有Claude产品。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://zcode.z.ai/cn/docs/qa",
+        "note": "ZCode文档核对GLM-5.4与Coding Plan。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/?bc=OTH&trk=article-ssr-frontend-pulse_little-text-block",
+        "note": "Salesforce披露已签收购Cresta协议，未交割。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://elevenflo.com/cases/character-technologies-inc-20283/analysis",
+        "note": "法院文书摘要显示12月14日开庭，12日尚未批准。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+        "note": "Fable 5.2与Mythos 5.2官方发布。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://openai.com/our-structure/?stream=top",
+        "note": "OpenAI的公司治理和集团结构说明。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://www.theinformation.com/newsletters/ai-agenda/ai-customer-support-startup-decagon-tests-investor-interest-6-billion-valuation-acquisition-interest",
+        "note": "Decagon探询估值60亿美元，不是交割；11月底原始报道。",
+        "read_at": "2026-12-12T07:19:08.844Z"
+      },
+      {
+        "url": "https://content.govdelivery.com/attachments/ORDOJ/2026/11/17/file_attachments/3860947/2026.11.17%20Oregon%20OpenAI%20Complaint%20FINAL.pdf#page=6",
+        "note": "2026年11月17日公开文件列OpenAI经营总部在美国旧金山。",
+        "read_at": "2026-12-12T07:21:15.831Z"
+      },
+      {
+        "url": "https://www.straitstimes.com/business/moonshot-said-to-eye-hong-kong-ipo-in-early-2027-after-value-hits-us50-billion",
+        "note": "10月6日报道最近私募完成，估值约500亿美元，预计2027年初IPO。",
+        "read_at": "2026-12-12T07:22:14.326Z"
+      },
+      {
+        "url": "https://sacra.com/c/emergent/",
+        "note": "Sacra估计Emergent于2025年12月为2500万美元，2026年2月达1亿美元；另报15万付费客户，均非MAU。",
+        "read_at": "2026-12-12T07:22:14.326Z"
+      },
+      {
+        "url": "https://api.github.com/repos/stablyai/orca",
+        "note": "GitHub公开API：stablyai/orca，176345 stars、11342 forks；截面不是活跃用户。",
+        "read_at": "2026-12-12T07:08:00.266090+00:00"
+      },
+      {
+        "url": "https://api.github.com/repos/pingdotgg/t3code",
+        "note": "GitHub公开API：pingdotgg/t3code，97358 stars、16541 forks；截面不是活跃用户。",
+        "read_at": "2026-12-12T07:08:00.225068+00:00"
+      }
+    ],
+    "limitations": [
+      "轮转未通过同口径核验的字段逐家列出，未以原值再确认，亦未写零值。全池新闻窗口截至12月12日本轮读取时，未覆盖其后发布的消息。",
+      "模型收入要求API指标；OpenAI、Anthropic、Kimi、MiniMax、智谱的混合公司收入、目标或套餐不能替换API单项；未取得各家可比的月度推理token和同比。",
+      "Replit目前收入仅估计；应用常披露累计注册、项目量、访问或席位而非可认可的MAU/DAU。Orca、T3 Code的GitHub关注不代替使用；Play未得到同包同地区的上周截面。",
+      "Tripo与Meshy最近可比网站月活是2026年10月，非本周增量；未独立核到Tripo新一轮投后或最新精确收入。Emergent为历史月实收年化而非合同ARR。",
+      "拟议估值保留标签；Higgsfield和DeepSeek本期没有相应交割。没有根据清单产生多报行业规模或把缺少披露表述为没有变化。"
+    ]
+  },
+  "apply_report": "  + APP Rogo.arr: 40.0 -> 100 (Rogo 12月10日宣布ARR超过1亿美元，按已披露下界计100M USD；Reuters直接向公司确认，不用年初以来6倍推同比。 交叉材料：https://www.reuters.com/legal/transactional/rogo-hits-375-billion-valuation-strong-demand-wall-street-banks-2026-12-10/；https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance)\n  + APP Rogo.val: 2.0 -> 3.75 (12月10日路透及E轮领投方确认融资4亿美元已完成，成交估值37.5亿美元，取3.75B USD。 交叉材料：https://www.prnewswire.com/news-releases/rogo-raises-400-million-series-e-surpasses-100-million-in-arr-302963302.html；https://www.bvp.com/news/rogo-the-ai-powered-os-for-finance)\n  + APP Higgsfield.arr: 1350 -> 1500 (公司12月7日披露11月初运行速率已逾15亿美元；Sacra独立估算对照10月13.5亿美元。按最近4周实收×13，含点数消费，不代表已签年费。 交叉材料：https://sacra.com/c/higgsfield/)\n  + APP Higgsfield.valPending: None -> 15 (彭博经洛杉矶时报刊载：新一轮接近完成，拟估值约150亿美元；尚无交割公告，保留8月54亿美元原估值。)\n  + MODEL DeepSeek.valPending: None -> 250 (路透12月10日向知情人士核实筹划上海IPO，目标2500亿美元；不动10月约900亿美元成交估值，不标已上市。)\n  + MODEL Alibaba Qwen (通义千问).uc: Qwen4-Max正式版、千问办公与App -> Qwen4-Max、千问App与办公；办公接入HappyWan视频 (千问办公12月9日上线阿里视频模型HappyWan；Qwen4-Max仍是语言模型线。 交叉材料：https://help.aliyun.com/zh/model-studio/qwen4-max；https://www.caixin.com/2026-12-09/102513607.html)\n  + MODEL MiniMax.val: 6.93 -> 10.25 (12月11日Stock Analysis：港股0100市值802.2亿港元；当日收盘227.60 HKD，约3.5248亿股；1 USD=7.8301 HKD，折合10.2451B USD，四舍五入10.25。 交叉材料：https://www.investing.com/equities/minimax-group-inc；https://www.investing.com/currencies/usd-hkd-historical-data)\n  + MODEL Zhipu AI.val: 22.57 -> 25.99 (12月11日Stock Analysis：港股2513市值2035.2亿港元；独立报价417.40港元，约4.8759亿股。1 USD=7.8301 HKD，折合25.9920B USD。 交叉材料：https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data；https://www.investing.com/currencies/usd-hkd-historical-data)\n  + MODEL OpenAI.uc: GPT-6.2 Astra/Sol、ChatGPT与Codex -> GPT-6.3 Astra、GPT-6.2 Sol、ChatGPT与Codex (12月11日官方产品更新及路透报道GPT-6.3 Astra分批进入ChatGPT、Codex，更新原Astra型号。 交叉材料：https://www.reuters.com/business/openai-unveils-gpt-63-astra-it-seeks-keep-pace-with-anthropic-2026-12-11/)\n  + MODEL Anthropic.val: 1720 -> 1660 (12月11日收盘市值约1.66万亿美元即1660B USD；收盘价121.68 USD与约136.8亿股交叉复算，保留行情源有效精度。 交叉材料：https://chartexchange.com/symbol/nasdaq-ant/historical/；https://stockanalysis.com/stocks/ant/statistics/)\n  + APP Instinct.uc: C端个人agent，短信/电话调用，邀请制 -> 邀请制个人助理；可用短信、通话或iOS和Android App (CEO 12月10日确认开放移动端分发，用户仍需邀请，不把新入口写成全面开放。 交叉材料：https://www.thekeyword.co/news/instinct-ai-agent-app-transaction-cut)\n  + APP Meta Muse.uc: Meta个人agent（美加英），免费+$20/$100订阅 -> 个人助理Muse扩至欧盟18岁以上；基础免费，可选订阅 (Meta欧盟上线公告及路透核实新增地区；原有市场和套餐继续，欧盟不直接套用美国价格。 交叉材料：https://www.reuters.com/technology/meta-launches-muse-ai-agent-eu-2026-12-07/)\n  + ai_progress: 9 条\n  = Alibaba Qwen (通义千问).parent confirmed unchanged (阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web)\n  = Alibaba Qwen (通义千问).val confirmed unchanged (阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web)\n  = Alibaba Qwen (通义千问).valPending confirmed unchanged (阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web)\n  = Alibaba Qwen (通义千问).listed confirmed unchanged (阿里官方模型与千问产品文件确认内嵌阿里产品线；按仓库规则不列独立融资估值或股票。 交叉材料：https://docs.qwenwork.cn/release-notes/web)\n  = Tencent Hunyuan (腾讯混元).parent confirmed unchanged (腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4)\n  = Tencent Hunyuan (腾讯混元).val confirmed unchanged (腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4)\n  = Tencent Hunyuan (腾讯混元).valPending confirmed unchanged (腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4)\n  = Tencent Hunyuan (腾讯混元).listed confirmed unchanged (腾讯公开模型卡和云服务目录确认混元属腾讯产品线；按仓库规则独立估值、上市栏留空。 交叉材料：https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4)\n  = Tencent Hunyuan (腾讯混元).uc confirmed unchanged (腾讯云与模型卡核对混元Hy4 / Hy4-flash，元宝产品仍可访问。 交叉材料：https://huggingface.co/tencent/Hy4/blob/main/README_CN.md；https://yuanbao.tencent.com/)\n  = Perplexity.arr re-checked (CEO访谈披露收入运行速率突破10亿美元，与Sacra在11月的估计交叉；保留1000M USD。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Perplexity.val confirmed unchanged (路透8月24日报道：前次已完成200亿美元；讨论中的300亿美元以上不当成交。后续公司资料未证实交割。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Perplexity.valPending confirmed unchanged (路透8月24日报道：前次已完成200亿美元；讨论中的300亿美元以上不当成交。后续公司资料未证实交割。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Perplexity.uc confirmed unchanged (企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Perplexity.cat confirmed unchanged (企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Perplexity.biz confirmed unchanged (企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Perplexity.stage confirmed unchanged (企业目录与个人产品核对Search、Comet、Computer及个人/企业双渠道；达上述收入体量，维持规模阶段。 交叉材料：https://sacra.com/c/perplexity/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Lovable.arr confirmed unchanged (9月24日公司向TechCrunch确认年化收入6亿美元，Sacra交叉核对；未把项目数当使用人数。 交叉材料：https://sacra.com/c/lovable/)\n  = Lovable.val confirmed unchanged (公司8月12日公布完成C轮融资；独立采访确认成交估值133亿美元。 交叉材料：https://techcrunch.com/2026/08/12/lovable-confirms-new-13-3b-valuation-raises-another-400m/)\n  = Lovable.uc confirmed unchanged (自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text)\n  = Lovable.cat confirmed unchanged (自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text)\n  = Lovable.biz confirmed unchanged (自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text)\n  = Lovable.stage confirmed unchanged (自然语言构建全栈软件，面向个人与企业。产品案例与规模化收入支持现有用途、赛道与规模阶段。 交叉材料：https://techcrunch.com/2026/09/24/lovables-annualized-revenue-crosses-600m-as-vibe-coding-takes-off/；https://lovable.dev/blog/series-c?trk=public_post_comment-text)\n  = Replit.val re-checked (Replit 3月11日宣布D轮完成、估值90亿美元，TechCrunch同日交叉核实。 交叉材料：https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Replit.uc confirmed unchanged (Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Replit.cat re-checked (Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Replit.stage re-checked (Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block)\n  = Replit.biz re-checked (Replit云端编程及Missions智能体产品面向个人和企业；已交割D轮及客户规模支持规模阶段。 交叉材料：https://replit.com/blog/replit-raises-400-million-dollars；https://techcrunch.com/2026/03/11/replit-snags-9b-valuation-6-months-after-hitting-3b/?trk=article-ssr-frontend-pulse_little-text-block)\n  = MiniMax.listed confirmed unchanged (港交所0100仍交易，已核对12月11日行情。 交叉材料：https://www.investing.com/equities/minimax-group-inc)\n  = MiniMax.region confirmed unchanged (运营总部上海，维持CN。)\n  = MiniMax.arrg confirmed unchanged (2026年上半年报披露公司总收入同比283.1%；收入同比字段保留半年度财务同比，不用其推算当前API ARR。)\n  = MiniMax.uc confirmed unchanged (官网列M4、海螺H3及H3 Image；MFlashKV技术说明与M4相符。 交叉材料：https://www.minimax.io/blog/mflashkv-open)\n  = Zhipu AI.listed confirmed unchanged (港交所2513仍交易，核对12月11日收盘。 交叉材料：https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data)\n  = Zhipu AI.region confirmed unchanged (运营总部北京，维持CN。)\n  = Zhipu AI.arrg confirmed unchanged (2026半年度全公司财务收入同比399.7%；保留同比字段的历史报告期，不等于API同比。)\n  = Zhipu AI.uc confirmed unchanged (官方ZCode文档及AutoClaw实页同时验证GLM-5.4、Coding Plan与工具入口。 交叉材料：https://autoclaw.zhipuai.cn/blog/model/GLM-5.4/)\n  = OpenAI.val confirmed unchanged (已到账首笔约110亿美元按1.25万亿美元估值；同一估值的余下融资当时未完成。后续未读到整轮交割证明。 交叉材料：https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/)\n  = OpenAI.valPending confirmed unchanged (已到账首笔约110亿美元按1.25万亿美元估值；同一估值的余下融资当时未完成。后续未读到整轮交割证明。 交叉材料：https://www.reuters.com/business/openai-secures-11-billion-funding-125-trillion-valuation-bloomberg-news-reports-2026-11-06/)\n  = OpenAI.region confirmed unchanged (11月17日公开材料确认美国旧金山经营总部。)\n  = Anthropic.listed confirmed unchanged (NASDAQ:ANT按12月11日交易状态复核。 交叉材料：https://chartexchange.com/symbol/nasdaq-ant/historical/)\n  = Anthropic.region confirmed unchanged (经营总部美国旧金山，维持US。)\n  = Anthropic.uc confirmed unchanged (Anthropic官方模型目录与发布文件核验Fable/Mythos 5.2；Google正式文档亦列Opus 5.5。 交叉材料：https://www.anthropic.com/claude-fable-and-mythos-5-2；https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/)\n  = Kimi (Moonshot).uc confirmed unchanged (官方产品公告列Work、API；Hugging Face官方仓库现可读，列有Safetensors权重与文件。 交叉材料：https://huggingface.co/moonshotai/Kimi-K3.1-Pro)\n  = Kimi (Moonshot).val confirmed unchanged (华尔街日报及中文报道交叉核对最近私募估值500亿美元。新融资/上市尚未交割，仍是私募估值。 交叉材料：https://www.zhangtongshe.com/article/detail?id=104315 交叉材料：https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df)\n  = Kimi (Moonshot).region re-checked (华尔街日报确认Moonshot是总部在北京的独立AI企业。 交叉材料：https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df)\n  = Kimi (Moonshot).listed re-checked (WSJ披露秘密递表，仍为非上市状态；核验至本轮未见开始交易公告。 交叉材料：https://www.wsj.com/tech/ai/chinas-moonshot-ai-confidentially-filed-hong-kong-ipo-28f8b5df)\n  = Instinct.access confirmed unchanged (创始人确认仍限邀请，手机App仅属分发扩展。)\n  ++ Meshy (ARR $100.0M / val $1.5B clears the hard bar)\n  ++ Emergent (ARR $99.6M / val $0.3B clears the hard bar)\n  ? Tripo (grey zone)\n\napplied 13 / confirmed 46 / promoted 2 / queued 1 / skipped 0 / rejected 0\nWARN  models[Google Gemini]: no provenance yet for arr\nWARN  apps[Midjourney]: no provenance yet for val\nWARN  apps[Granola]: no provenance yet for arr\nWARN  apps[Ideogram]: no provenance yet for val\nWARN  category concentration: creative is 11/40 = 28% (limit 25%)\n",
+  "validation": "WARN  models[Google Gemini]: no provenance yet for arr\nWARN  apps[Midjourney]: no provenance yet for val\nWARN  apps[Granola]: no provenance yet for arr\nWARN  apps[Ideogram]: no provenance yet for val\nWARN  category concentration: creative is 11/40 = 28% (limit 25%)\n\n0 error(s), 5 warning(s)"
+}
