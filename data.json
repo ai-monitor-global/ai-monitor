@@ -4,7 +4,7 @@
     "next_update": "2026-09-06",
     "update_notes": "2026-12-19: 24 项已核实更新 — APP Perplexity.val: 20 -> 35; APP Perplexity.valPending: 30 -> None; APP Perplexity.arrg: 400 -> 350; APP Sierra.val: 15.8 -> 30; APP Sierra.valPending: 30 -> None; APP Character.ai.uc: AI角色娱乐；资产出售待法院批准 -> AI角色娱乐；法院已批准平台出售，待交割",
     "schema": 2,
-    "last_run": "2026-12-19",
+    "last_run": "2026-12-20",
     "stale_days": 120,
     "categories": {
       "coding": {
@@ -3199,7 +3199,7 @@
         "error": null
       },
       "openrouter": {
-        "at": "2026-12-14",
+        "at": "2026-12-20",
         "ok": true,
         "error": null,
         "weeks": 66,
@@ -7626,7 +7626,8 @@
           "as_of": "2026-03-30",
           "source": "3月30日CEO向Moneycontrol披露月度实收8.3M USD×12=99.6M，投资人核对收款口径；AWS六月回顾达100M。含按量消费，不是全额续约合同。1月完成估值0.3B USD融资。已知使用第三方Claude，未披露是否自训或自训推理占比。 交叉材料：https://www.moneycontrol.com/news/business/startup/emergent-s-100-million-arr-puzzle-what-counts-as-revenue-in-the-ai-era-13874558.html/amp；https://aws.amazon.com/aws-startups/learn/from-yc-to-aws-how-emergent-hit-100m-usd-annualized-revenue-in-8-months/；https://techcrunch.com/2026/01/20/indian-vibe-coding-startup-emergent-raises-70m-at-300m-valuation-from-softbank-khosla-ventures/?trk=article-ssr-frontend-pulse_little-text-block；https://claude.com/customers/emergent；https://help.emergent.sh/the-universal-llm-key",
           "url": "https://www.moneycontrol.com/news/business/startup/many-varied-ways-arr-is-measured-nowadays-but-cash-collections-are-indisputable-vinod-khosla-backs-ai-portfolio-company-emergent-13874020.html",
-          "conf": "medium"
+          "conf": "medium",
+          "checked": "2026-12-19"
         },
         "arr": {
           "as_of": "2026-07-16",
@@ -7719,7 +7720,11 @@
           "url": "https://www.bianews.com/news/details?id=241594",
           "conf": "medium"
         }
-      }
+      },
+      "listed": "",
+      "parent": "",
+      "valPending": null,
+      "access": null
     }
   ],
   "ai_progress": {
@@ -8406,11 +8411,20 @@
       "nM": 17,
       "nA": 41,
       "nMrev": 12
+    },
+    {
+      "date": "2026-12-20",
+      "mARR": 150.43,
+      "aARR": 15.5,
+      "tok": 15873.8,
+      "nM": 17,
+      "nA": 41,
+      "nMrev": 12
     }
   ],
   "openrouter": {
-    "as_of": "2026-12-13",
-    "fetched": "2026-12-14",
+    "as_of": "2026-12-19",
+    "fetched": "2026-12-20",
     "wow_pct": 6.7,
     "weekly": [
       {
