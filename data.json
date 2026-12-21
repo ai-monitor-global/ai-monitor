@@ -4,7 +4,7 @@
     "next_update": "2026-09-06",
     "update_notes": "2026-12-19: 24 项已核实更新 — APP Perplexity.val: 20 -> 35; APP Perplexity.valPending: 30 -> None; APP Perplexity.arrg: 400 -> 350; APP Sierra.val: 15.8 -> 30; APP Sierra.valPending: 30 -> None; APP Character.ai.uc: AI角色娱乐；资产出售待法院批准 -> AI角色娱乐；法院已批准平台出售，待交割",
     "schema": 2,
-    "last_run": "2026-12-20",
+    "last_run": "2026-12-21",
     "stale_days": 120,
     "categories": {
       "coding": {
@@ -3199,11 +3199,11 @@
         "error": null
       },
       "openrouter": {
-        "at": "2026-12-20",
+        "at": "2026-12-21",
         "ok": true,
         "error": null,
-        "weeks": 66,
-        "wow_pct": 6.7
+        "weeks": 67,
+        "wow_pct": 23.8
       },
       "routine-weekly": {
         "at": "2026-12-19",
@@ -8420,12 +8420,21 @@
       "nM": 17,
       "nA": 41,
       "nMrev": 12
+    },
+    {
+      "date": "2026-12-21",
+      "mARR": 150.43,
+      "aARR": 15.5,
+      "tok": 15873.8,
+      "nM": 17,
+      "nA": 41,
+      "nMrev": 12
     }
   ],
   "openrouter": {
-    "as_of": "2026-12-19",
-    "fetched": "2026-12-20",
-    "wow_pct": 6.7,
+    "as_of": "2026-12-20",
+    "fetched": "2026-12-21",
+    "wow_pct": 23.8,
     "weekly": [
       {
         "week": "2025-09-08",
@@ -8690,6 +8699,10 @@
       {
         "week": "2026-12-07",
         "tok": 252.6
+      },
+      {
+        "week": "2026-12-14",
+        "tok": 312.73
       }
     ],
     "source": "OpenRouter datasets API（rankings 同源，top50+other 全平台口径）",
