@@ -1,10 +1,10 @@
 {
   "meta": {
-    "last_updated": "2026-12-19",
+    "last_updated": "2026-12-26",
     "next_update": "2026-09-06",
-    "update_notes": "2026-12-19: 24 项已核实更新 — APP Perplexity.val: 20 -> 35; APP Perplexity.valPending: 30 -> None; APP Perplexity.arrg: 400 -> 350; APP Sierra.val: 15.8 -> 30; APP Sierra.valPending: 30 -> None; APP Character.ai.uc: AI角色娱乐；资产出售待法院批准 -> AI角色娱乐；法院已批准平台出售，待交割",
+    "update_notes": "2026-12-26: 12 项已核实更新 — MODEL MiniMax.val: 9.84 -> 11.64; MODEL Zhipu AI.val: 31.74 -> 29.3; MODEL Anthropic.val: 2072.77 -> 2099.23; MODEL Zhipu AI.uc: GLM-5.4（Coding Plan）、ZCode与AutoClaw -> GLM-5.4开放权重、Coding Plan与AutoClaw; APP Ideogram.uc: Ideogram 4.6图像编辑与Vector矢量生成 -> Ideogram 4.6图像编辑、开放权重Dev与Vector; APP Mercor.uc: 专家训练数据与企业模型评测 -> 专家训练数据与APEX-Agents Pro专业任务评测",
     "schema": 2,
-    "last_run": "2026-12-21",
+    "last_run": "2026-12-26",
     "stale_days": 120,
     "categories": {
       "coding": {
@@ -101,138 +101,6 @@
       }
     },
     "changelog": [
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "Anthropic",
-        "field": "uc",
-        "old": "Claude Opus 4.8、Claude Code",
-        "new": "Claude Opus 5、Claude Code",
-        "source": "Axios 2026-07-24《Anthropic releases new model, Opus 5》及 Anthropic Claude Developer Platform 更新日志（2026-07-24 上线 Claude Opus 5，取代 Opus 4.8）",
-        "conf": "high",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "Google Gemini",
-        "field": "uc",
-        "old": "Gemini 3 Pro／3.6 Flash、Gemma",
-        "new": "Gemini 3.1 Pro／3.6 Flash、Gemma",
-        "source": "Google Cloud 官方文档（Gemini Enterprise Agent Platform 模型页「Gemini 3.1 Pro」，抓取于 2026-08-29）；tech-insider 2026-04 报道 Gemini 3.1 Pro 已发布；Codersera 2026-08-23 追踪显示 Gemini 3.5 Pro 截至 8 月底仍未发布。故 Pro 档旗舰应为 3.1 Pro 而非已被取代的 Gemini 3 Pro",
-        "conf": "medium",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "MiniMax",
-        "field": "arr",
-        "old": 300,
-        "new": 800,
-        "source": "量子位（QbitAI）2026-08（\"MiniMax ARR暴涨500%，token暴涨2000%\"）引述公司随2026年中期业绩披露的最新数据：截至2026年8月ARR已超过8亿美元（对照2026年2月业绩会披露的1.5亿美元）；原始数据以美元披露，无需汇率换算",
-        "conf": "medium",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "MiniMax",
-        "field": "arrg",
-        "old": 159,
-        "new": 283,
-        "source": "MiniMax Group (0100.HK) 官方公告《MiniMax Announces First Half 2026 Financial Results》2026-08-26：2026上半年收入由3,040万美元增至1.166亿美元，同比增长283.1%（公司以美元披露）；Bloomberg 2026-08-26 亦报道同一数字",
-        "conf": "high",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "MiniMax",
-        "field": "val",
-        "old": 10.8,
-        "new": 13.0,
-        "source": "Yahoo Finance 与 Investing.com 香港站 0100.HK 报价页（2026-08-19 至 08-21）：MiniMax-W 市值约1,011–1,021亿港元（股价约310–329港元、已发行股份约3.14亿股），按1美元=7.79港元换算约合130亿美元（上市公司市值，非传闻融资估值）；Caixin 2026-08-06 亦报道纳入港股通当日市值\"重回千亿港元\"",
-        "conf": "medium",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "MiniMax",
-        "field": "tokG",
-        "old": 320,
-        "new": 2000,
-        "source": "量子位（QbitAI）2026-08 引述公司中期业绩披露数据：token 调用量\"暴涨2000%\"（与ARR自2026年2月1.5亿美元增至8亿美元同一披露口径，即约2026年2月至8月的增幅）；比例数据无货币换算问题",
-        "conf": "medium",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "Mistral AI",
-        "field": "uc",
-        "old": "Mistral Large 3、Le Chat",
-        "new": "Mistral Large 3、Vibe（原 Le Chat）",
-        "source": "heise online 2026-06-01 / the-decoder 2026-05-29：Mistral 在 AI Now Summit 上将 Le Chat 更名为 Vibe，合并聊天、Work Mode 与编码代理；旗舰模型仍为 2025-12-02 发布的 Mistral 3 系列（Mistral Large 3），2026-04-29 另发布 Medium 3.5（中端档，非旗舰）",
-        "conf": "high",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "Cohere",
-        "field": "uc",
-        "old": "Command A、Embed 4、North 平台",
-        "new": "Command A+、Rerank 4、North 平台",
-        "source": "IntuitionLabs《Cohere: A Profile of its LLMs and Enterprise AI Strategy》2026年8月版（称2026年发布节奏为1月 Model Vault、2月 Tiny Aya、5月 Command A+）；Futurum Group 2026年报道 Rerank 4 与 Model Vault 发布",
-        "conf": "medium",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "models",
-        "entity": "01.AI",
-        "field": "uc",
-        "old": "万智2.5平台、企业多智能体",
-        "new": "万策决策中枢、老板AI/销冠AI/投资官AI",
-        "source": "央广网 2026-07-07 / 智东西(163)2026-07-07：零一万物在北京举办“万策AI”发布会，推出企业AI决策中枢万策平台及“一号位AI”矩阵（老板AI、销冠AI、投资官AI），公司官网产品页现以“万策决策中枢平台 + 老板AI/销冠AI/投资官AI”为首位产品线，万智2.5平台退居底层企业大模型平台",
-        "conf": "high",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "apps",
-        "entity": "Runway",
-        "field": "arr",
-        "old": 100,
-        "new": 90,
-        "source": "Sacra 公司页面（最近更新约 2026-04）：Sacra estimates Runway hit $90M in annualized revenue in June 2025, up from ~$70M at year-end 2024；Runway 官方拒绝披露收入（Crunchbase News 2026-02-10）",
-        "conf": "medium",
-        "forced": null
-      },
-      {
-        "date": "2026-09-01",
-        "pass": "reverify",
-        "section": "apps",
-        "entity": "Gamma",
-        "field": "arrg",
-        "old": 200,
-        "new": 234,
-        "source": "Sacra 公司页（约 2026-03 更新）：2025年10月 ARR 约 $102M，2024年底约 $30.5M ARR，推算同比约 +234%；均为美元，无需汇率换算",
-        "conf": "medium",
-        "forced": null
-      },
       {
         "date": "2026-09-01",
         "pass": "reverify",
@@ -3168,6 +3036,138 @@
         "source": "11月18日SEC招股书合并季度损益表：三季度收入16956百万美元，对比去年同期1382百万美元，同比增长1126.9%；延续财务同比，非API收入或其年化值。",
         "conf": "high",
         "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "MiniMax",
+        "field": "val",
+        "old": 9.84,
+        "new": 11.64,
+        "source": "Stock Analysis与阿思达克12月24日收盘258.80港元，约3.5248亿股，按英为财情1美元=7.8382港元折11.64B美元。 交叉：https://www.aastocks.com/pkages/broker/access/chi/dquote.asp?symbol=0100；https://www.investing.com/currencies/usd-hkd-historical-data",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "Zhipu AI",
+        "field": "val",
+        "old": 31.74,
+        "new": 29.3,
+        "source": "Stock Analysis与经济通12月24日收盘471港元，按约4.8759亿总股本（含未上市股份，港交所月报核对）、英为财情1美元=7.8382港元折29.30B美元。 交叉：https://content.etnet.com.hk/content/cpyrevamp/sc/stock_quote.php?code=02513；https://www.investing.com/currencies/usd-hkd-historical-data；https://www.hkexnews.hk/listedco/listconews/sehk/2026/1104/2026110401759_c.pdf#page=1",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "Anthropic",
+        "field": "val",
+        "old": 2072.77,
+        "new": 2099.23,
+        "source": "Stock Analysis、英为财情12月24日收157.05美元；沿用11月招股书及11月20日交割公告所列足额超配后133.66642276亿股，约2099.23B美元。 交叉：https://www.investing.com/equities/anthropic-historical-data；https://s2.q4cdn.com/500980920/files/doc_downloads/Anthropic-PBC-424B4.pdf#page=147；https://www.anthropic.com/news/ipo-close?format=full",
+        "conf": "medium",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "Zhipu AI",
+        "field": "uc",
+        "old": "GLM-5.4（Coding Plan）、ZCode与AutoClaw",
+        "new": "GLM-5.4开放权重、Coding Plan与AutoClaw",
+        "source": "12月24日报道与智谱模型页交叉确认开放权重，区别于12月2日API上线。 交叉：https://huggingface.co/zai-org/GLM-5.4；https://docs.bigmodel.cn/cn/update/new-releases；https://autoclaw.z.ai/en/blog/model/fdbcf670-a0a2-4aed-8e9b-7f1ccca63027/",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "apps",
+        "entity": "Ideogram",
+        "field": "uc",
+        "old": "Ideogram 4.6图像编辑与Vector矢量生成",
+        "new": "Ideogram 4.6图像编辑、开放权重Dev与Vector",
+        "source": "Ideogram现行模型目录与自托管文档，补入4.6 Dev开放权重版，非本周首次发布。 交叉：https://ideogram.ai/models/4.6-dev/；https://ideogram.ai/models/4.6/",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "apps",
+        "entity": "Mercor",
+        "field": "uc",
+        "old": "专家训练数据与企业模型评测",
+        "new": "专家训练数据与APEX-Agents Pro专业任务评测",
+        "source": "12月17日厂商披露专业任务评测更新，全量复核补录该产品。 交叉：https://www.mercor.com/enterprise-evals/",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "Anthropic",
+        "field": "uc",
+        "old": "Claude Fable/Mythos 5.2、Opus 5.5与Claude Code",
+        "new": "Claude Opus/Sonnet 5.6、Fable与Claude Code",
+        "source": "Anthropic官方和路透12月21日：Opus、Sonnet更新至5.6。 交叉：https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "Kimi (Moonshot)",
+        "field": "uc",
+        "old": "Kimi K3.1 Pro开放权重、Kimi Work与API",
+        "new": "Kimi K3.2 Flash、K3.1 Pro与Kimi Work",
+        "source": "12月22日发布K3.2 Flash，Kimi官方技术介绍与周报核对。 交叉：https://www.kimi.com/en/blog/kimi-k3-2-flash?query=getting-started；https://www.kimi.com/en/product-updates/weekly-update-2026-12-22",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "01.AI",
+        "field": "uc",
+        "old": "万策企业决策智能体；已停止公共模型API",
+        "new": "万策企业AI操作系统；公共模型API已停",
+        "source": "经济参考网12月23日报道22日升级，保留公共API原有状态。",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "models",
+        "entity": "Tencent Hunyuan (腾讯混元)",
+        "field": "uc",
+        "old": "混元Hy4/Hy4-flash与腾讯元宝",
+        "new": "混元Hy4与Hy4.1 flash、元宝与WorkBuddy",
+        "source": "智通财经与IT之家12月24日：发布Hy4.1 flash并接入WorkBuddy。 交叉：https://m.ithome.com/html/1046823.htm",
+        "conf": "high",
+        "forced": null
+      },
+      {
+        "date": "2026-12-26",
+        "pass": "routine-weekly",
+        "section": "apps",
+        "entity": "Instinct",
+        "field": "uc",
+        "old": "邀请制个人助理；可用短信、通话或iOS和Android App",
+        "new": "邀请制个人助理；美国短信渠道新增亚马逊购物推荐",
+        "source": "12月21日亚马逊与路透：已有美国用户可用iMessage、RCS获取推荐，交易回到亚马逊完成；并非首次开放或定价。 交叉：https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/；https://www.androidauthority.com/instinct-amazon-shopping-integration-3748765/",
+        "conf": "high",
+        "forced": null
       }
     ],
     "review_queue": [],
@@ -3206,14 +3206,14 @@
         "wow_pct": 23.8
       },
       "routine-weekly": {
-        "at": "2026-12-19",
+        "at": "2026-12-26",
         "ok": true,
         "error": null,
-        "applied": 24,
+        "applied": 12,
         "rejected": 0,
-        "confirmed": 41,
-        "promoted": 1,
-        "queued": 1
+        "confirmed": 51,
+        "promoted": 0,
+        "queued": 0
       },
       "manual-review": {
         "at": "2026-09-03",
@@ -3343,7 +3343,7 @@
     },
     {
       "name": "Anthropic",
-      "uc": "Claude Fable/Mythos 5.2、Opus 5.5与Claude Code",
+      "uc": "Claude Opus/Sonnet 5.6、Fable与Claude Code",
       "region": "US",
       "arr": 100000,
       "arrg": 1126.9,
@@ -3351,7 +3351,7 @@
       "tokG": 300,
       "trainPerRun": 12,
       "runsPerYear": 3,
-      "val": 2072.77,
+      "val": 2099.23,
       "m": 96,
       "retired": false,
       "prov": {
@@ -3363,10 +3363,10 @@
           "conf": "high"
         },
         "uc": {
-          "as_of": "2026-12-19",
-          "checked": "2026-12-19",
-          "source": "当前产品目录核对Fable、Mythos、Opus和编程产品线。 交叉：https://www.anthropic.com/claude/fable；https://www.anthropic.com/claude/opus；https://stockanalysis.com/stocks/ant/company/",
-          "url": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+          "as_of": "2026-12-21",
+          "checked": "2026-12-26",
+          "source": "Anthropic官方和路透12月21日：Opus、Sonnet更新至5.6。 交叉：https://www.reuters.com/technology/anthropic-launches-claude-56-models-with-tighter-safeguards-2026-12-21/",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?trk=public_post_comment-text",
           "conf": "high"
         },
         "arr": {
@@ -3377,11 +3377,11 @@
           "conf": "medium"
         },
         "val": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "12月18日收盘155.07美元×133.66642276亿股，约2072.77B美元。SEC 424B4含同步配售，11月20日公告全额超配；不用行情商136.8亿股口径。 交叉：https://stockanalysis.com/stocks/ant/market-cap/；https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm；https://www.anthropic.com/news/ipo-close?int_medium=2026-11-21&int_source=bussol",
-          "url": "https://stockanalysis.com/news/anthropic-closes-above-2-trillion-market-cap/",
-          "conf": "high"
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "Stock Analysis、英为财情12月24日收157.05美元；沿用11月招股书及11月20日交割公告所列足额超配后133.66642276亿股，约2099.23B美元。 交叉：https://www.investing.com/equities/anthropic-historical-data；https://s2.q4cdn.com/500980920/files/doc_downloads/Anthropic-PBC-424B4.pdf#page=147；https://www.anthropic.com/news/ipo-close?format=full",
+          "url": "https://stockanalysis.com/stocks/ant/history/",
+          "conf": "medium"
         },
         "region": {
           "as_of": "2026-12-18",
@@ -3405,7 +3405,7 @@
           "conf": "high"
         }
       },
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "listed": "NASDAQ:ANT",
       "parent": "",
       "valPending": null
@@ -3564,7 +3564,7 @@
     },
     {
       "name": "Kimi (Moonshot)",
-      "uc": "Kimi K3.1 Pro开放权重、Kimi Work与API",
+      "uc": "Kimi K3.2 Flash、K3.1 Pro与Kimi Work",
       "region": "CN",
       "arr": 1000,
       "arrg": 400,
@@ -3584,10 +3584,10 @@
           "conf": "medium"
         },
         "uc": {
-          "as_of": "2026-12-12",
-          "checked": "2026-12-12",
-          "source": "官方产品公告列Work、API；Hugging Face官方仓库现可读，列有Safetensors权重与文件。 交叉材料：https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
-          "url": "https://www.kimi.com/en/blog/kimi-k3-1-pro?trk=article-ssr-frontend-pulse_little-text-block",
+          "as_of": "2026-12-22",
+          "checked": "2026-12-26",
+          "source": "12月22日发布K3.2 Flash，Kimi官方技术介绍与周报核对。 交叉：https://www.kimi.com/en/blog/kimi-k3-2-flash?query=getting-started；https://www.kimi.com/en/product-updates/weekly-update-2026-12-22",
+          "url": "https://finance.eastmoney.com/a/202612223961357363.html",
           "conf": "high"
         },
         "arr": {
@@ -3626,7 +3626,7 @@
           "conf": "medium"
         }
       },
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-26",
       "listed": "",
       "parent": "",
       "valPending": null
@@ -3641,8 +3641,8 @@
       "tokG": 1900,
       "trainPerRun": 6,
       "runsPerYear": 2,
-      "val": 9.84,
-      "m": 43,
+      "val": 11.64,
+      "m": 40,
       "retired": false,
       "prov": {
         "arr": {
@@ -3654,55 +3654,55 @@
         },
         "arrg": {
           "as_of": "2026-08-26",
-          "checked": "2026-12-19",
-          "source": "MiniMax 8月26日经营公告：上半年全公司财务收入同比283.1%，核历史比较期间，不用作API收入。",
+          "checked": "2026-12-26",
+          "source": "公司8月26日中报：核实2026上半年合并收入同比283.1%，与平台分部增速不同。",
           "url": "https://www.minimax.cn/news/minimax-%E5%8F%91%E5%B8%83-2026-%E5%B9%B4%E4%B8%AD%E6%9C%9F%E4%B8%9A%E7%BB%A9-1787744159",
           "conf": "high"
         },
         "val": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "经济通、Stock Analysis 2026年12月18日：收218.80港元，市值771.23亿港元；Investing.com同日1美元=7.8353港元，约9.84B美元。 交叉：https://stockanalysis.com/quote/hkg/0100/；https://www.investing.com/currencies/usd-hkd-historical-data",
-          "url": "https://content.etnet.com.hk/content/cpyrevamp/sc/stock_quote.php?code=00100",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "Stock Analysis与阿思达克12月24日收盘258.80港元，约3.5248亿股，按英为财情1美元=7.8382港元折11.64B美元。 交叉：https://www.aastocks.com/pkages/broker/access/chi/dquote.asp?symbol=0100；https://www.investing.com/currencies/usd-hkd-historical-data",
+          "url": "https://stockanalysis.com/quote/hkg/0100/",
           "conf": "high"
         },
         "uc": {
-          "as_of": "2026-12-19",
-          "checked": "2026-12-19",
-          "source": "MiniMax官网产品目录核对M4、H3和图像产品。 交叉：https://www.minimax.io/blog/minimax-h3-image",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "MiniMax产品目录仍列M4、海螺H3及H3 Image。",
           "url": "https://www.minimax.io/",
           "conf": "high"
         },
         "region": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "公司资料、行情确认HKEX:0100及上海总部。 交叉：https://stockanalysis.com/quote/hkg/0100/",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "公司资料与行情核对总部上海及证券代码HKEX:0100。 交叉：https://stockanalysis.com/quote/hkg/0100/",
           "url": "https://stockanalysis.com/quote/hkg/0100/company/",
           "conf": "high"
         },
         "tokG": {
           "as_of": "2026-08-26",
-          "checked": "2026-12-19",
-          "source": "核实7月用量约为1月20倍，即较1月增加1900%，并非年度增速。",
-          "url": "https://www.infoq.cn/article/OtZAGeLtUBgd9UzkO7eC",
+          "checked": "2026-12-26",
+          "source": "新京报8月26日业绩会：7月用量达到1月20倍，核实该区间增长1900%；不是同比。",
+          "url": "https://www.bjnews.com.cn/detail/1787785279129511.html",
           "conf": "medium"
         },
         "listed": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "公司资料、行情确认HKEX:0100及上海总部。 交叉：https://stockanalysis.com/quote/hkg/0100/",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "公司资料与行情核对总部上海及证券代码HKEX:0100。 交叉：https://stockanalysis.com/quote/hkg/0100/",
           "url": "https://stockanalysis.com/quote/hkg/0100/company/",
           "conf": "high"
         }
       },
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "listed": "HKEX:0100",
       "parent": "",
       "valPending": null
     },
     {
       "name": "Zhipu AI",
-      "uc": "GLM-5.4（Coding Plan）、ZCode与AutoClaw",
+      "uc": "GLM-5.4开放权重、Coding Plan与AutoClaw",
       "region": "CN",
       "arr": 1800,
       "arrg": 399.7,
@@ -3710,8 +3710,8 @@
       "tokG": 3900,
       "trainPerRun": 5,
       "runsPerYear": 2,
-      "val": 31.74,
-      "m": 56,
+      "val": 29.3,
+      "m": 60,
       "retired": false,
       "prov": {
         "arr": {
@@ -3723,48 +3723,48 @@
         },
         "arrg": {
           "as_of": "2026-09-01",
-          "checked": "2026-12-19",
+          "checked": "2026-12-26",
           "source": "中报公司收入同比399.7%，确认该财报期间；业务线增速不同。 交叉：https://api3.cls.cn/share/article/2470120?app=stib&os=android&sv=231",
           "url": "https://www.cnfin.com/kx/detail/20260831/4462960_1.html",
           "conf": "high"
         },
         "val": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "Stock Analysis、英为财情2026年12月18日：收510港元×4.8759亿股；按1美元=7.8353港元，约31.74B美元。 交叉：https://cn.investing.com/equities/knowledge-atlas-tech-joint-stock-historical-data；https://www.investing.com/currencies/usd-hkd-historical-data",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "Stock Analysis与经济通12月24日收盘471港元，按约4.8759亿总股本（含未上市股份，港交所月报核对）、英为财情1美元=7.8382港元折29.30B美元。 交叉：https://content.etnet.com.hk/content/cpyrevamp/sc/stock_quote.php?code=02513；https://www.investing.com/currencies/usd-hkd-historical-data；https://www.hkexnews.hk/listedco/listconews/sehk/2026/1104/2026110401759_c.pdf#page=1",
           "url": "https://stockanalysis.com/quote/hkg/2513/",
           "conf": "high"
         },
         "uc": {
-          "as_of": "2026-12-19",
-          "checked": "2026-12-19",
-          "source": "智谱开发日志和AutoClaw公告核对旗舰模型、编码套餐与Agent。 交叉：https://autoclaw.zhipuai.cn/blog/model/GLM-5.4/；https://zcode.z.ai/",
-          "url": "https://docs.bigmodel.cn/cn/update/new-releases",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "12月24日报道与智谱模型页交叉确认开放权重，区别于12月2日API上线。 交叉：https://huggingface.co/zai-org/GLM-5.4；https://docs.bigmodel.cn/cn/update/new-releases；https://autoclaw.z.ai/en/blog/model/fdbcf670-a0a2-4aed-8e9b-7f1ccca63027/",
+          "url": "https://finance.eastmoney.com/a/202612243963189626.html",
           "conf": "high"
         },
         "region": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "公司资料、行情确认HKEX:2513及北京总部。 交叉：https://stockanalysis.com/quote/hkg/2513/",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "公司资料与月报复核北京总部、港股HKEX:2513。 交叉：https://www.itiger.com/hans/news/1184368256",
           "url": "https://stockanalysis.com/quote/hkg/2513/company/",
           "conf": "high"
         },
         "listed": {
-          "as_of": "2026-12-18",
-          "checked": "2026-12-19",
-          "source": "公司资料、行情确认HKEX:2513及北京总部。 交叉：https://stockanalysis.com/quote/hkg/2513/",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "公司资料与月报复核北京总部、港股HKEX:2513。 交叉：https://www.itiger.com/hans/news/1184368256",
           "url": "https://stockanalysis.com/quote/hkg/2513/company/",
           "conf": "high"
         },
         "tokG": {
           "as_of": "2026-08-31",
-          "checked": "2026-12-19",
-          "source": "科创板日报8月31日业绩会：MaaS调用较年初超过40倍，核实此前按40倍水平记录的增幅下限；不是年度同比。",
+          "checked": "2026-12-26",
+          "source": "科创板日报8月31日：MaaS调用较年初超过40倍，维持40倍水平对应的增幅下限3900%，非年度同比。",
           "url": "https://api3.cls.cn/share/article/2470120?app=stib&os=android&sv=231",
           "conf": "medium"
         }
       },
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "listed": "HKEX:2513",
       "parent": "",
       "valPending": null
@@ -3895,7 +3895,7 @@
     },
     {
       "name": "01.AI",
-      "uc": "万策企业决策智能体；已停止公共模型API",
+      "uc": "万策企业AI操作系统；公共模型API已停",
       "region": "CN",
       "arr": 100,
       "arrg": 150,
@@ -3922,10 +3922,10 @@
           "conf": "medium"
         },
         "uc": {
-          "as_of": "2026-12-19",
-          "checked": "2026-12-19",
-          "source": "澎湃新闻、IT之家及官网核对总部项目、企业决策业务和公共API停止日。 交叉：https://www.ithome.com/0/987/951.htm；https://www.01.ai/blog/en/en/en/solution-investment.html",
-          "url": "https://www.thepaper.cn/newsDetail_forward_34367427",
+          "as_of": "2026-12-22",
+          "checked": "2026-12-26",
+          "source": "经济参考网12月23日报道22日升级，保留公共API原有状态。",
+          "url": "https://www.jjckb.cn/20261223/e8d8b0f317c74a82b2d922cd3b42e66e/c.html",
           "conf": "high"
         },
         "val": {
@@ -3957,7 +3957,7 @@
           "conf": "medium"
         }
       },
-      "checked_at": "2026-12-19",
+      "checked_at": "2026-12-26",
       "listed": "",
       "parent": "",
       "valPending": null
@@ -4261,7 +4261,7 @@
       "listed": "",
       "m": 0,
       "retired": false,
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "prov": {
         "arr": {
           "as_of": "2026-09-18",
@@ -4271,45 +4271,45 @@
           "conf": "medium"
         },
         "uc": {
-          "as_of": "2026-12-01",
-          "checked": "2026-12-05",
-          "source": "在现有Amazon模型线增加Ergo，不为母公司内嵌模型重复建行或分配AWS收入。",
-          "url": "https://www.aboutamazon.com/amazon-ergo",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AWS产品目录、母公司资料：Nova与Ergo属于美国亚马逊。内嵌产品线无独立证券代码、成交估值或待定股权交易。 交叉：https://stockanalysis.com/stocks/amzn/company/",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html",
           "conf": "high"
         },
         "region": {
-          "as_of": "2026-09-18",
-          "checked": "2026-09-20",
-          "source": "复核维持：Amazon / AWS 总部美国华盛顿州西雅图，归属 US",
-          "url": "https://aws.amazon.com/blogs/aws/introducing-amazon-nova-frontier-intelligence-and-industry-leading-price-performance/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AWS产品目录、母公司资料：Nova与Ergo属于美国亚马逊。内嵌产品线无独立证券代码、成交估值或待定股权交易。 交叉：https://stockanalysis.com/stocks/amzn/company/",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html",
           "conf": "high"
         },
         "parent": {
-          "as_of": "2026-11-28",
-          "checked": "2026-11-28",
-          "source": "Amazon/AWS模型线；保留母公司及独立估值、待定估值和上市代码空值。",
-          "url": "https://aws.amazon.com/nova/models/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AWS产品目录、母公司资料：Nova与Ergo属于美国亚马逊。内嵌产品线无独立证券代码、成交估值或待定股权交易。 交叉：https://stockanalysis.com/stocks/amzn/company/",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html",
           "conf": "high"
         },
         "val": {
-          "as_of": "2026-11-28",
-          "checked": "2026-11-28",
-          "source": "Amazon/AWS模型线；保留母公司及独立估值、待定估值和上市代码空值。",
-          "url": "https://aws.amazon.com/nova/models/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AWS产品目录、母公司资料：Nova与Ergo属于美国亚马逊。内嵌产品线无独立证券代码、成交估值或待定股权交易。 交叉：https://stockanalysis.com/stocks/amzn/company/",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html",
           "conf": "high"
         },
         "valPending": {
-          "as_of": "2026-11-28",
-          "checked": "2026-11-28",
-          "source": "Amazon/AWS模型线；保留母公司及独立估值、待定估值和上市代码空值。",
-          "url": "https://aws.amazon.com/nova/models/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AWS产品目录、母公司资料：Nova与Ergo属于美国亚马逊。内嵌产品线无独立证券代码、成交估值或待定股权交易。 交叉：https://stockanalysis.com/stocks/amzn/company/",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html",
           "conf": "high"
         },
         "listed": {
-          "as_of": "2026-11-28",
-          "checked": "2026-11-28",
-          "source": "Amazon/AWS模型线；保留母公司及独立估值、待定估值和上市代码空值。",
-          "url": "https://aws.amazon.com/nova/models/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AWS产品目录、母公司资料：Nova与Ergo属于美国亚马逊。内嵌产品线无独立证券代码、成交估值或待定股权交易。 交叉：https://stockanalysis.com/stocks/amzn/company/",
+          "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/model-cards-amazon.html",
           "conf": "high"
         }
       },
@@ -4330,7 +4330,7 @@
       "listed": "",
       "m": 0,
       "retired": false,
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "prov": {
         "arr": {
           "as_of": "2026-09-01",
@@ -4340,45 +4340,45 @@
           "conf": "medium"
         },
         "uc": {
-          "as_of": "2026-11-11",
-          "checked": "2026-12-05",
-          "source": "当前官方目录仍列5.5 Flash预览、Base与千帆。",
-          "url": "https://ernie.baidu.com/zh/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "百度及千帆产品目录与公司资料：中国百度内嵌模型业务，保留Preview、Base与API服务，不挂母公司证券或估值。 交叉：https://ernie.baidu.com/zh/；https://cloud.baidu.com/product/qianfan.html；https://stockanalysis.com/stocks/bidu/company/",
+          "url": "https://cloud.baidu.com/product/model.html",
           "conf": "high"
         },
         "region": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "百度内嵌模型线、北京主体；独立估值/待定估值/证券代码按仓库内嵌规则为空。",
-          "url": "https://ernie.baidu.com/zh/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "百度及千帆产品目录与公司资料：中国百度内嵌模型业务，保留Preview、Base与API服务，不挂母公司证券或估值。 交叉：https://ernie.baidu.com/zh/；https://cloud.baidu.com/product/qianfan.html；https://stockanalysis.com/stocks/bidu/company/",
+          "url": "https://cloud.baidu.com/product/model.html",
           "conf": "high"
         },
         "parent": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "百度内嵌模型线、北京主体；独立估值/待定估值/证券代码按仓库内嵌规则为空。",
-          "url": "https://ernie.baidu.com/zh/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "百度及千帆产品目录与公司资料：中国百度内嵌模型业务，保留Preview、Base与API服务，不挂母公司证券或估值。 交叉：https://ernie.baidu.com/zh/；https://cloud.baidu.com/product/qianfan.html；https://stockanalysis.com/stocks/bidu/company/",
+          "url": "https://cloud.baidu.com/product/model.html",
           "conf": "high"
         },
         "val": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "百度内嵌模型线、北京主体；独立估值/待定估值/证券代码按仓库内嵌规则为空。",
-          "url": "https://ernie.baidu.com/zh/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "百度及千帆产品目录与公司资料：中国百度内嵌模型业务，保留Preview、Base与API服务，不挂母公司证券或估值。 交叉：https://ernie.baidu.com/zh/；https://cloud.baidu.com/product/qianfan.html；https://stockanalysis.com/stocks/bidu/company/",
+          "url": "https://cloud.baidu.com/product/model.html",
           "conf": "high"
         },
         "valPending": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "百度内嵌模型线、北京主体；独立估值/待定估值/证券代码按仓库内嵌规则为空。",
-          "url": "https://ernie.baidu.com/zh/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "百度及千帆产品目录与公司资料：中国百度内嵌模型业务，保留Preview、Base与API服务，不挂母公司证券或估值。 交叉：https://ernie.baidu.com/zh/；https://cloud.baidu.com/product/qianfan.html；https://stockanalysis.com/stocks/bidu/company/",
+          "url": "https://cloud.baidu.com/product/model.html",
           "conf": "high"
         },
         "listed": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "百度内嵌模型线、北京主体；独立估值/待定估值/证券代码按仓库内嵌规则为空。",
-          "url": "https://ernie.baidu.com/zh/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "百度及千帆产品目录与公司资料：中国百度内嵌模型业务，保留Preview、Base与API服务，不挂母公司证券或估值。 交叉：https://ernie.baidu.com/zh/；https://cloud.baidu.com/product/qianfan.html；https://stockanalysis.com/stocks/bidu/company/",
+          "url": "https://cloud.baidu.com/product/model.html",
           "conf": "high"
         }
       },
@@ -4392,14 +4392,14 @@
     },
     {
       "name": "Tencent Hunyuan (腾讯混元)",
-      "uc": "混元Hy4/Hy4-flash与腾讯元宝",
+      "uc": "混元Hy4与Hy4.1 flash、元宝与WorkBuddy",
       "arr": null,
       "arrg": null,
       "val": null,
       "listed": "",
       "m": 0,
       "retired": false,
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-26",
       "prov": {
         "arr": {
           "as_of": "2026-09-18",
@@ -4409,10 +4409,10 @@
           "conf": "medium"
         },
         "uc": {
-          "as_of": "2026-12-12",
-          "checked": "2026-12-12",
-          "source": "腾讯云与模型卡核对混元Hy4 / Hy4-flash，元宝产品仍可访问。 交叉材料：https://huggingface.co/tencent/Hy4/blob/main/README_CN.md；https://yuanbao.tencent.com/",
-          "url": "https://cloud.tencent.com/document/product/1823/130675?date=2026-11-04&model=hy4",
+          "as_of": "2026-12-24",
+          "checked": "2026-12-26",
+          "source": "智通财经与IT之家12月24日：发布Hy4.1 flash并接入WorkBuddy。 交叉：https://m.ithome.com/html/1046823.htm",
+          "url": "https://cn.investing.com/news/stock-market-news/article-3727298",
           "conf": "high"
         },
         "region": {
@@ -4485,7 +4485,7 @@
         },
         "uc": {
           "as_of": "2026-12-02",
-          "checked": "2026-12-05",
+          "checked": "2026-12-26",
           "source": "模型供应方正文12月2日更新明确更名及续约；保留Cursor实体键和既有parent。",
           "url": "https://openai.com/index/our-decision-on-cursor-following-its-acquisition-by-spacex/",
           "conf": "high"
@@ -4505,25 +4505,25 @@
           "conf": "medium"
         },
         "cat": {
-          "as_of": "2026-11-21",
-          "checked": "2026-11-21",
-          "source": "当前官方定价核实代码开发、个人及企业产品，维持coding和B2B+B2C。",
-          "url": "https://cursor.com/pricing",
+          "as_of": "2026-11-30",
+          "checked": "2026-12-26",
+          "source": "11月30日Cursor官宣更名Grok Build，代码编辑器与编程代理延续。 交叉：https://businessofgtm.com/articles/spacex-cursor-grok-build-rename",
+          "url": "https://forum.cursor.com/t/cursor-is-now-grok-build/179623",
           "conf": "high"
         },
         "stage": {
-          "as_of": "2026-06-08",
-          "checked": "2026-11-21",
-          "source": "Forbes 6月8日4000M年化收入和5万以上企业团队支持既有规模化阶段；仅确认该阶段判断，非新增客户披露。 交叉材料：https://sacra.com/c/cursor/",
-          "url": "https://tollbit.forbes.com/sites/richardnieva/2026/06/08/cursor-4-billion-annualized-revenue/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "团队和个人计划、大型客户收入与既有规模支持企业为主的规模化开发应用。 交叉：https://sacra.com/c/cursor/?trk=public_profile__reactions-text；https://dealroom.co/news/134107-cursor-tops-4b-annualized-revenue-june-2026/",
+          "url": "https://prod.cursor.com/docs/account/teams/pricing",
           "conf": "medium"
         },
         "biz": {
-          "as_of": "2026-11-21",
-          "checked": "2026-11-21",
-          "source": "当前官方定价核实代码开发、个人及企业产品，维持coding和B2B+B2C。",
-          "url": "https://cursor.com/pricing",
-          "conf": "high"
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "团队和个人计划、大型客户收入与既有规模支持企业为主的规模化开发应用。 交叉：https://sacra.com/c/cursor/?trk=public_profile__reactions-text；https://dealroom.co/news/134107-cursor-tops-4b-annualized-revenue-june-2026/",
+          "url": "https://prod.cursor.com/docs/account/teams/pricing",
+          "conf": "medium"
         },
         "ti": {
           "as_of": "2026-11-21",
@@ -4533,31 +4533,31 @@
           "conf": "medium"
         },
         "parent": {
-          "as_of": "2026-10-20",
-          "checked": "2026-11-21",
-          "source": "SpaceX三季报确认8月14日完成Cursor全资收购；依仓库子公司规则，parent=SpaceX，自身val/valPending/listed留空。 交叉材料：https://cursor.com/en-US/blog/joining-spacex",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "Cursor与SpaceX申报文件确认8月14日收购交割并并表。独立股权估值、待定估值和证券代码按内嵌规则保持空。 交叉：https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "url": "https://prod.cursor.com/blog/joining-spacex?trk=article-ssr-frontend-pulse_little-text-block",
           "conf": "high"
         },
         "val": {
-          "as_of": "2026-10-20",
-          "checked": "2026-11-21",
-          "source": "SpaceX三季报确认8月14日完成Cursor全资收购；依仓库子公司规则，parent=SpaceX，自身val/valPending/listed留空。 交叉材料：https://cursor.com/en-US/blog/joining-spacex",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "Cursor与SpaceX申报文件确认8月14日收购交割并并表。独立股权估值、待定估值和证券代码按内嵌规则保持空。 交叉：https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "url": "https://prod.cursor.com/blog/joining-spacex?trk=article-ssr-frontend-pulse_little-text-block",
           "conf": "high"
         },
         "valPending": {
-          "as_of": "2026-10-20",
-          "checked": "2026-11-21",
-          "source": "SpaceX三季报确认8月14日完成Cursor全资收购；依仓库子公司规则，parent=SpaceX，自身val/valPending/listed留空。 交叉材料：https://cursor.com/en-US/blog/joining-spacex",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "Cursor与SpaceX申报文件确认8月14日收购交割并并表。独立股权估值、待定估值和证券代码按内嵌规则保持空。 交叉：https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "url": "https://prod.cursor.com/blog/joining-spacex?trk=article-ssr-frontend-pulse_little-text-block",
           "conf": "high"
         },
         "listed": {
-          "as_of": "2026-10-20",
-          "checked": "2026-11-21",
-          "source": "SpaceX三季报确认8月14日完成Cursor全资收购；依仓库子公司规则，parent=SpaceX，自身val/valPending/listed留空。 交叉材料：https://cursor.com/en-US/blog/joining-spacex",
-          "url": "https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "Cursor与SpaceX申报文件确认8月14日收购交割并并表。独立股权估值、待定估值和证券代码按内嵌规则保持空。 交叉：https://www.sec.gov/Archives/edgar/data/1181412/000162828026066880/spcx-20260930.htm",
+          "url": "https://prod.cursor.com/blog/joining-spacex?trk=article-ssr-frontend-pulse_little-text-block",
           "conf": "high"
         }
       },
@@ -4572,7 +4572,7 @@
           "Cursor Grok 4.6"
         ]
       },
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "listed": "",
       "parent": "SpaceX",
       "valPending": null,
@@ -5702,8 +5702,8 @@
       "prov": {
         "val": {
           "as_of": "2026-03-25",
-          "checked": "2026-12-05",
-          "source": "C轮已公告USD1.5B估值，独立报道交叉：https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/",
+          "checked": "2026-12-26",
+          "source": "Granola与TechCrunch 3月25日、Inc.后续采访：C轮投后15亿美元，1.25亿美元是融资额。 交叉：https://techcrunch.com/2026/03/25/granola-raises-125m-hits-1-5b-valuation-as-it-expands-from-meeting-notetaker-to-enterprise-ai-app/?trk=article-ssr-frontend-pulse_little-text-block；https://www.inc.com/amit-katwala/how-granola-ai-built-a-cult-like-following-for-a-note-taking-app-and-grew-revenue-10x/91430561?mvgt=1mb4bSsgqUEP",
           "url": "https://www.granola.ai/blog/series-c",
           "conf": "high"
         },
@@ -5715,17 +5715,17 @@
           "conf": "medium"
         },
         "biz": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "个人及企业方案支持横向企业生产力和B2B+B2C分类。",
-          "url": "https://www.granola.ai/pricing",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "官网企业客户和个人至企业套餐核实企业生产力及付费对象。 交叉：https://www.granola.ai/blog/series-c",
+          "url": "https://www.granola.ai/pricing?trk=article-ssr-frontend-pulse_little-text-block",
           "conf": "high"
         },
         "cat": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "个人及企业方案支持横向企业生产力和B2B+B2C分类。",
-          "url": "https://www.granola.ai/pricing",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "官网企业客户和个人至企业套餐核实企业生产力及付费对象。 交叉：https://www.granola.ai/blog/series-c",
+          "url": "https://www.granola.ai/pricing?trk=article-ssr-frontend-pulse_little-text-block",
           "conf": "high"
         },
         "ti": {
@@ -5743,10 +5743,10 @@
           "conf": "medium"
         },
         "uc": {
-          "as_of": "2026-11-11",
-          "checked": "2026-12-05",
-          "source": "会议笔记与每日agent背景简报，导航列语音输入。",
-          "url": "https://www.granola.ai/blog/introducing-your-agent-brief",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "官网产品记录、文档核对会议记录、语音输入和代理每日简报。 交叉：https://docs.granola.ai/help-center/getting-more-from-your-notes/granola-chat-dictation-vs-transcription?via=evan-taylor",
+          "url": "https://www.granola.ai/updates",
           "conf": "high"
         }
       },
@@ -5755,7 +5755,7 @@
         "tokenShare": null,
         "models": []
       },
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "listed": "",
       "parent": "",
       "valPending": null,
@@ -6129,7 +6129,7 @@
     },
     {
       "name": "Ideogram",
-      "uc": "Ideogram 4.6图像编辑与Vector矢量生成",
+      "uc": "Ideogram 4.6图像编辑、开放权重Dev与Vector",
       "cat": "creative",
       "stage": "pmf",
       "arr": 7,
@@ -6143,24 +6143,24 @@
       "retired": false,
       "prov": {
         "uc": {
-          "as_of": "2026-11-19",
-          "checked": "2026-12-05",
-          "source": "轮转补核11月19日4.6更新；不是本周新发布。",
-          "url": "https://ideogram.ai/models/4.6/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "Ideogram现行模型目录与自托管文档，补入4.6 Dev开放权重版，非本周首次发布。 交叉：https://ideogram.ai/models/4.6-dev/；https://ideogram.ai/models/4.6/",
+          "url": "https://ideogram.ai/features/about/",
           "conf": "high"
         },
         "cat": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "图像/矢量生成面向个人创作及企业API，支持creative与B2C+B2B。",
-          "url": "https://ideogram.ai/models/4.6/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "官方个人、团队订阅及图像生成和编辑API，核实创意应用和个人及企业服务。 交叉：https://docs.ideogram.ai/plans-and-billing/team-plan；https://ideogram.ai/models/4.6/",
+          "url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
           "conf": "high"
         },
         "biz": {
-          "as_of": "2026-12-05",
-          "checked": "2026-12-05",
-          "source": "图像/矢量生成面向个人创作及企业API，支持creative与B2C+B2B。",
-          "url": "https://ideogram.ai/models/4.6/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "官方个人、团队订阅及图像生成和编辑API，核实创意应用和个人及企业服务。 交叉：https://docs.ideogram.ai/plans-and-billing/team-plan；https://ideogram.ai/models/4.6/",
+          "url": "https://docs.ideogram.ai/plans-and-billing/available-plans",
           "conf": "high"
         },
         "stage": {
@@ -6204,7 +6204,7 @@
         "tokenShare": null,
         "models": []
       },
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "listed": "",
       "parent": "",
       "valPending": null,
@@ -6645,8 +6645,8 @@
       "prov": {
         "arr": {
           "as_of": "2026-12-03",
-          "checked": "2026-12-05",
-          "source": "公司披露ARR超过USD700M，保留700M下限；当前Sacra页面估计亦为700M但所指6月，非第二份12月实测：https://sacra.com/c/alphasense/",
+          "checked": "2026-12-26",
+          "source": "AlphaSense 12月3日公告明列ARR超过7亿美元、同比超40%，保留下限。Sacra 6月数值交叉，仅核该已披露基线，不使用同额信贷。 交叉：https://sacra.com/c/alphasense/",
           "url": "https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
           "conf": "medium"
         },
@@ -6662,42 +6662,42 @@
           "source": "Sacra 公司页（2026-07 更新）估算 2026年6月 ARR 7 亿美元；fintech.global 2026-06-04 报道公司确认 2026 年 Q1 ARR 超 6 亿美元、3.5 亿美元轮次估值 75 亿美元（已交割）",
           "url": "https://sacra.com/c/alphasense/",
           "conf": "medium",
-          "checked": "2026-12-05"
+          "checked": "2026-12-26"
         },
         "arrg": {
           "as_of": "2026-12-03",
-          "checked": "2026-12-05",
-          "source": "公司披露ARR同比超过40%，现值40为保守下限。",
+          "checked": "2026-12-26",
+          "source": "AlphaSense 12月3日公告明列ARR超过7亿美元、同比超40%，保留下限。Sacra 6月数值交叉，仅核该已披露基线，不使用同额信贷。 交叉：https://sacra.com/c/alphasense/",
           "url": "https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
-          "conf": "high"
+          "conf": "medium"
         },
         "cat": {
-          "as_of": "2026-12-03",
-          "checked": "2026-12-05",
-          "source": "SuperAnalyst金融投研与企业订阅，支持finance、B2B和scale分类。",
-          "url": "https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
-          "conf": "medium"
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AlphaSense产品说明与企业客户披露支持金融投研智能体、企业服务和规模化分类。 交叉：https://www.alpha-sense.com/press/alphasense-introduces-superanalyst-the-always-on-ai-execution-layer-for-decision-grade-intelligence/；https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
+          "url": "https://help.alpha-sense.com/hc/en-us/articles/53911346856851-SuperAnalyst-FAQs",
+          "conf": "high"
         },
         "biz": {
-          "as_of": "2026-12-03",
-          "checked": "2026-12-05",
-          "source": "SuperAnalyst金融投研与企业订阅，支持finance、B2B和scale分类。",
-          "url": "https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
-          "conf": "medium"
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AlphaSense产品说明与企业客户披露支持金融投研智能体、企业服务和规模化分类。 交叉：https://www.alpha-sense.com/press/alphasense-introduces-superanalyst-the-always-on-ai-execution-layer-for-decision-grade-intelligence/；https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
+          "url": "https://help.alpha-sense.com/hc/en-us/articles/53911346856851-SuperAnalyst-FAQs",
+          "conf": "high"
         },
         "uc": {
-          "as_of": "2026-12-03",
-          "checked": "2026-12-05",
-          "source": "SuperAnalyst金融投研与企业订阅，支持finance、B2B和scale分类。",
-          "url": "https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
-          "conf": "medium"
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AlphaSense产品说明与企业客户披露支持金融投研智能体、企业服务和规模化分类。 交叉：https://www.alpha-sense.com/press/alphasense-introduces-superanalyst-the-always-on-ai-execution-layer-for-decision-grade-intelligence/；https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
+          "url": "https://help.alpha-sense.com/hc/en-us/articles/53911346856851-SuperAnalyst-FAQs",
+          "conf": "high"
         },
         "stage": {
-          "as_of": "2026-12-03",
-          "checked": "2026-12-05",
-          "source": "SuperAnalyst金融投研与企业订阅，支持finance、B2B和scale分类。",
-          "url": "https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
-          "conf": "medium"
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "AlphaSense产品说明与企业客户披露支持金融投研智能体、企业服务和规模化分类。 交叉：https://www.alpha-sense.com/press/alphasense-introduces-superanalyst-the-always-on-ai-execution-layer-for-decision-grade-intelligence/；https://www.alpha-sense.com/press/alphasense-announces-usd700m-revolving-credit-facility-from-leading-global-investment-banks/",
+          "url": "https://help.alpha-sense.com/hc/en-us/articles/53911346856851-SuperAnalyst-FAQs",
+          "conf": "high"
         },
         "ti": {
           "as_of": "2026-12-03",
@@ -6710,7 +6710,7 @@
       "listed": "",
       "parent": "",
       "valPending": null,
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "access": null
     },
     {
@@ -6930,7 +6930,7 @@
     },
     {
       "name": "Mercor",
-      "uc": "专家训练数据与企业模型评测",
+      "uc": "专家训练数据与APEX-Agents Pro专业任务评测",
       "cat": "hr",
       "stage": "scale",
       "arr": 600.0,
@@ -6964,9 +6964,9 @@
         },
         "val": {
           "as_of": "2026-11-10",
-          "checked": "2026-12-05",
-          "source": "已融资D轮估值USD20B，Reuters独立交叉：https://www.investing.com/news/stock-market-news/ai-training-startup-mercor-valued-at-20-billion-in-latest-funding-round-5016179",
-          "url": "https://www.mercor.com/blog/series-d/",
+          "checked": "2026-12-26",
+          "source": "Mercor与路透11月10日确认D轮7.5亿美元，估值200亿美元。 交叉：https://www.reuters.com/legal/transactional/ai-training-startup-mercor-valued-20-billion-latest-funding-round-2026-11-10/",
+          "url": "https://www.mercor.com/blog/series-d/?trk=public_post_comment-text",
           "conf": "high"
         },
         "listed": {
@@ -6977,31 +6977,31 @@
           "conf": "high"
         },
         "uc": {
-          "as_of": "2026-11-10",
-          "checked": "2026-12-05",
-          "source": "现行业务覆盖专家数据与企业评测，按官方D轮正文更新。",
-          "url": "https://www.mercor.com/blog/series-d/",
+          "as_of": "2026-12-17",
+          "checked": "2026-12-26",
+          "source": "12月17日厂商披露专业任务评测更新，全量复核补录该产品。 交叉：https://www.mercor.com/enterprise-evals/",
+          "url": "https://www.mercor.com/blog/introducing-apex-agents-pro/",
           "conf": "high"
         },
         "cat": {
-          "as_of": "2026-11-10",
-          "checked": "2026-12-05",
-          "source": "核心仍为专家匹配/数据服务，企业客户与规模支持hr、B2B、scale；不把专家注册量记为活跃用户。",
-          "url": "https://www.mercor.com/blog/series-d/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "专家供给与面向企业的评测业务已形成规模，保留人才服务分类，不将客户总支出写入收入。 交叉：https://www.mercor.com/enterprise-evals/；https://www.mercor.com/blog/series-d/?trk=public_post_comment-text；https://sacra.com/c/mercor/",
+          "url": "https://www.reuters.com/legal/transactional/ai-training-startup-mercor-valued-20-billion-latest-funding-round-2026-11-10/",
           "conf": "medium"
         },
         "stage": {
-          "as_of": "2026-11-10",
-          "checked": "2026-12-05",
-          "source": "核心仍为专家匹配/数据服务，企业客户与规模支持hr、B2B、scale；不把专家注册量记为活跃用户。",
-          "url": "https://www.mercor.com/blog/series-d/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "专家供给与面向企业的评测业务已形成规模，保留人才服务分类，不将客户总支出写入收入。 交叉：https://www.mercor.com/enterprise-evals/；https://www.mercor.com/blog/series-d/?trk=public_post_comment-text；https://sacra.com/c/mercor/",
+          "url": "https://www.reuters.com/legal/transactional/ai-training-startup-mercor-valued-20-billion-latest-funding-round-2026-11-10/",
           "conf": "medium"
         },
         "biz": {
-          "as_of": "2026-11-10",
-          "checked": "2026-12-05",
-          "source": "核心仍为专家匹配/数据服务，企业客户与规模支持hr、B2B、scale；不把专家注册量记为活跃用户。",
-          "url": "https://www.mercor.com/blog/series-d/",
+          "as_of": "2026-12-26",
+          "checked": "2026-12-26",
+          "source": "专家供给与面向企业的评测业务已形成规模，保留人才服务分类，不将客户总支出写入收入。 交叉：https://www.mercor.com/enterprise-evals/；https://www.mercor.com/blog/series-d/?trk=public_post_comment-text；https://sacra.com/c/mercor/",
+          "url": "https://www.reuters.com/legal/transactional/ai-training-startup-mercor-valued-20-billion-latest-funding-round-2026-11-10/",
           "conf": "medium"
         },
         "ti": {
@@ -7022,7 +7022,7 @@
       "listed": "",
       "parent": "",
       "valPending": null,
-      "checked_at": "2026-12-05",
+      "checked_at": "2026-12-26",
       "access": null
     },
     {
@@ -7238,7 +7238,7 @@
     },
     {
       "name": "Instinct",
-      "uc": "邀请制个人助理；可用短信、通话或iOS和Android App",
+      "uc": "邀请制个人助理；美国短信渠道新增亚马逊购物推荐",
       "cat": "assistant",
       "stage": "pmf",
       "arr": null,
@@ -7259,7 +7259,7 @@
         "tokenShare": null,
         "models": []
       },
-      "checked_at": "2026-12-12",
+      "checked_at": "2026-12-26",
       "prov": {
         "val": {
           "as_of": "2026-09-28",
@@ -7269,10 +7269,10 @@
           "conf": "high"
         },
         "uc": {
-          "as_of": "2026-12-10",
-          "checked": "2026-12-12",
-          "source": "CEO 12月10日确认开放移动端分发，用户仍需邀请，不把新入口写成全面开放。 交叉材料：https://www.thekeyword.co/news/instinct-ai-agent-app-transaction-cut",
-          "url": "https://sources.news/p/instinct-noah-shinn-mobile-app-google-rcs",
+          "as_of": "2026-12-21",
+          "checked": "2026-12-26",
+          "source": "12月21日亚马逊与路透：已有美国用户可用iMessage、RCS获取推荐，交易回到亚马逊完成；并非首次开放或定价。 交叉：https://www.reuters.com/legal/litigation/amazon-partners-with-ai-assistant-instinct-rare-opening-outside-agents-2026-12-21/；https://www.androidauthority.com/instinct-amazon-shopping-integration-3748765/",
+          "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
           "conf": "high"
         },
         "cat": {
@@ -7703,9 +7703,10 @@
       "retired": false,
       "prov": {
         "ownModel": {
-          "as_of": "2025-12-31",
-          "source": "智能涌现2026-07-14访谈核实2025年末ARR约4000万美元（历史可证下限，非本期新披露）；2026-07-14 C轮扩充后估值超20亿美元，取下限；2026-12-15公司确认自研V7上线，未披露调用份额。详见本期分项日期。交叉：https://www.36kr.com/p/3895119589670145；https://www.ffcap.cn/research/20261214a0de2x00；https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment；https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/；https://pixverse.ai/en/blog/pixverse-unveils-v7",
-          "url": "https://www.bianews.com/news/details?id=241594",
+          "as_of": "2026-12-15",
+          "checked": "2026-12-26",
+          "source": "12月15日公司明确三个核心产品系列V7、C1、R2完全自研并用于自有服务，维持主要自研判断，不填写未披露的比例。",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7?trk=public_post_comment-text",
           "conf": "medium"
         },
         "arr": {
@@ -7715,112 +7716,136 @@
           "conf": "medium"
         },
         "val": {
-          "as_of": "2025-12-31",
-          "source": "智能涌现2026-07-14访谈核实2025年末ARR约4000万美元（历史可证下限，非本期新披露）；2026-07-14 C轮扩充后估值超20亿美元，取下限；2026-12-15公司确认自研V7上线，未披露调用份额。详见本期分项日期。交叉：https://www.36kr.com/p/3895119589670145；https://www.ffcap.cn/research/20261214a0de2x00；https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment；https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/；https://pixverse.ai/en/blog/pixverse-unveils-v7",
-          "url": "https://www.bianews.com/news/details?id=241594",
+          "as_of": "2026-07-14",
+          "checked": "2026-12-26",
+          "source": "7月14日完成C轮追加，公司与TechCrunch确认估值已超20亿美元，沿用下限；C轮累计融资4.39亿美元。 交叉：https://pixverse.ai/en/blog/pixverse-closes-series-c-extension-and-announces-expansion-into-interactive-entertainment；https://creati.ai/ai-news/2026-07-14/pixverse-raises-439-million-as-video-ai-funding-shifts-toward-scale-world-models-and-enterprise/",
+          "url": "https://techcrunch.com/2026/07/13/video-generation-startup-pixverse-raises-439m-valuation-soars-past-2b/",
           "conf": "medium"
+        },
+        "uc": {
+          "as_of": "2026-12-15",
+          "checked": "2026-12-26",
+          "source": "官网与新京报核实V7自研视频创作产品面向个人、开发者和企业。 交叉：https://www.bjnews.com.cn/detail/1797312003129788.html",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7?trk=public_post_comment-text",
+          "conf": "high"
+        },
+        "cat": {
+          "as_of": "2026-12-15",
+          "checked": "2026-12-26",
+          "source": "官网与新京报核实V7自研视频创作产品面向个人、开发者和企业。 交叉：https://www.bjnews.com.cn/detail/1797312003129788.html",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7?trk=public_post_comment-text",
+          "conf": "high"
+        },
+        "biz": {
+          "as_of": "2026-12-15",
+          "checked": "2026-12-26",
+          "source": "官网与新京报核实V7自研视频创作产品面向个人、开发者和企业。 交叉：https://www.bjnews.com.cn/detail/1797312003129788.html",
+          "url": "https://pixverse.ai/en/blog/pixverse-unveils-v7?trk=public_post_comment-text",
+          "conf": "high"
         }
       },
       "listed": "",
       "parent": "",
       "valPending": null,
-      "access": null
+      "access": null,
+      "checked_at": "2026-12-26"
     }
   ],
   "ai_progress": {
     "enterprise": [
       {
-        "title": "Perplexity近半收入来自企业",
-        "summary": "企业客户贡献48%的收入。年初以来平台处理的Token超过1,000万亿，74%用于Computer或Teammates的智能体任务。两项占比分母不同，不能据此推算智能体收入。",
-        "date": "2026-12-14",
-        "source": "TechCrunch，创始人年末披露",
-        "url": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
-        "company": "Perplexity",
-        "example": "《财富》美国百强中已有52家是客户。观察后续用量付费能否转化成续约。"
+        "title": "Instinct 接入亚马逊购物，结账仍回到平台",
+        "summary": "美国用户可通过 iMessage 和 RCS 在助理中获取商品推荐，随后前往亚马逊网页或应用继续比较和结账。",
+        "date": "2026-12-21",
+        "source": "亚马逊公告",
+        "url": "https://www.aboutamazon.com/news/retail/amazon-instinct-alexa-for-shopping",
+        "company": "亚马逊、Instinct",
+        "example": "用户可把预算和偏好留在助理对话里，由零售平台承接购买。先区分谁推荐、谁成交，再看双方如何分配收入。"
       },
       {
-        "title": "年用量超万亿Token的火山客户超过500家",
-        "summary": "按相同的年用量门槛，一年前只有100家客户。豆包工作上线四个月后日活过1,200万，但日活不能当付费席位。",
-        "date": "2026-12-17",
-        "source": "上海证券报，火山引擎大会",
-        "url": "https://www.stcn.com/article/detail/4384509.html",
-        "company": "字节跳动",
-        "example": "企业客户跨过同一用量门槛，能比总调用增长更直接地反映重度使用范围。"
+        "title": "百度搭子覆盖逾 7,000 家企业",
+        "summary": "百度发布企业主动服务助理“小搭”及与秒哒的联合版，披露覆盖 70 多个行业场景、接入 1,800 多项专业能力。",
+        "date": "2026-12-23",
+        "source": "海报新闻，百度智能云大会",
+        "url": "https://finance.eastmoney.com/a/202612233962589121.html",
+        "company": "百度智能云",
+        "example": "覆盖企业数衡量推广范围。评估商业化仍需付费企业比例和持续使用频次。"
       },
       {
-        "title": "微软办公助手新增订阅放缓",
-        "summary": "媒体披露Microsoft 365 Copilot在9月季新增约500万订阅，低于6月季约1,300万。微软未在10月财报里公布这项数字。",
-        "date": "2026-12-17",
-        "source": "路透社转述The Information",
-        "url": "https://www.reuters.com/business/microsoft-365-copilot-quarterly-subscriber-growth-slows-sharply-information-2026-12-17/",
-        "company": "微软",
-        "example": "部署席位与持续使用并非一回事；还要跟踪折扣到期后的续费和每席任务量。"
+        "title": "企业运维平台把 28 个智能体接入工作流程",
+        "summary": "Coforge 扩展了运行在微软云上的 EvolveOps.AI。平台提供 28 个智能体，可连接 120 多种工具，覆盖企业服务管理、基础设施与云成本管理。",
+        "date": "2026-12-21",
+        "source": "Coforge 公司公告",
+        "url": "https://nsearchives.nseindia.in/corporate/COFORGE_21122026111611_IntimationofPressReleasellDecember212026Signed.pdf#page=2",
+        "company": "Coforge、微软",
+        "example": "以云成本管理为例，工具覆盖是部署条件，节省了多少人工和费用还需要客户数据。"
       }
     ],
     "models": [
       {
-        "title": "DeepSeek更新长任务执行方式",
-        "summary": "V4.1-Flash-1214让智能体并行调用工具。厂商称，在输出长度相近时，任务耗时缩短；这并不保证每个任务的费用都会下降。",
-        "date": "2026-12-14",
-        "source": "DeepSeek官方发布说明",
-        "url": "https://api-docs.deepseek.com/news/news261214/",
-        "kind": "eval"
-      },
-      {
-        "title": "字节同时更新视频生成与世界模型",
-        "summary": "Seedance 2.6、Seed 2.2 Turbo和Seed-World 1.0预览亮相。预览展示的能力还要经过真实工作流程检验，不能当作付费使用量。",
-        "date": "2026-12-16",
-        "source": "新华财经",
-        "url": "https://www.cnfin.com/gs-lb/detail/20261216/4509979_1.html",
+        "title": "Claude Opus 和 Sonnet 更新至 5.6",
+        "summary": "两款模型维持各自上代价格。厂商强调 Opus 在密集图表、文档和空间视觉任务上的改进。企业可按相同任务需要的复核次数比较实际成本。",
+        "date": "2026-12-21",
+        "source": "Anthropic 发布说明",
+        "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6?trk=public_post_comment-text",
         "kind": "sota"
       },
       {
-        "title": "Mistral与英伟达联合预训练两款模型",
-        "summary": "Mistral 5 Nano与Flash进入API公开预览并开放权重。两款模型由双方共同预训练，再由Mistral完成后训练，为高频任务提供托管与自行部署两种选择。",
-        "date": "2026-12-17",
-        "source": "Mistral官方更新记录",
-        "url": "https://docs.mistral.ai/resources/release-notes/2026-12-17-mistral-5-nano-and-flash-public-preview",
+        "title": "Kimi 首款 Flash 面向高频文档工作",
+        "summary": "K3.2 Flash 支持百万词元上下文、图片和视频输入。官方仍把更难的任务交给 K3.1 Pro，文件抽取、分类等常见任务可以先用轻量版本。",
+        "date": "2026-12-22",
+        "source": "月之暗面技术说明、12月22日发布报道",
+        "url": "https://www.kimi.com/en/blog/kimi-k3-2-flash?query=getting-started",
+        "kind": "sota"
+      },
+      {
+        "title": "混元将 WorkBuddy 的办公环境用于强化学习",
+        "summary": "Hy4.1 flash 开放权重，沿用上代价格。训练覆盖演示稿、文档和表格操作，模型在真实办公软件中完成任务的能力比单纯生成文字更值得跟踪。",
+        "date": "2026-12-24",
+        "source": "智通财经、腾讯混元发布",
+        "url": "https://cn.investing.com/news/stock-market-news/article-3727298",
         "kind": "training"
       },
       {
-        "title": "Glimmer 1.5把部分多模态任务移到本地",
-        "summary": "300亿参数模型面向个人电脑和单张消费级显卡。厂商报告工具调用次数减少；企业还要比较本地硬件利用率和任务完成质量。",
-        "date": "2026-12-18",
-        "source": "Meta研究团队",
-        "url": "https://research.meta.ai/blog/muse-glimmer-1-5",
-        "kind": "sota"
+        "title": "Tripo H3.5 在图生 3D 人工偏好榜列首位",
+        "summary": "在本次 17 款模型对比中，Tripo H3.5、Meshy 7.1 和 Tripo H3.1 分列第 1、3、6。评测比较几何与外观，尚不能说明可直接投产的资产比例或付费留存。",
+        "date": "2026-12-24",
+        "source": "每日经济新闻、Benchmark.ai 同榜核对",
+        "url": "https://www.nbd.com.cn/articles/2026-12-24/4686741.html",
+        "kind": "eval"
       }
     ],
     "infra_invest": [
       {
-        "title": "Anthropic洽谈芯片采购融资",
-        "summary": "消息人士称，Anthropic正在讨论约170亿美元的融资以购买英伟达芯片。交易还在洽谈中，不计入已落实订单。",
-        "date": "2026-12-16",
-        "source": "路透社",
-        "url": "https://www.reuters.com/legal/transactional/goldman-apollo-talks-anthropics-17-billion-chip-financing-bloomberg-news-reports-2026-12-16/",
-        "layer": "加速芯片与采购融资",
+        "title": "英特尔在中国获得新一批推理芯片采购承诺",
+        "summary": "路透援引知情人士称，Crescent Island 获得逾 200 万颗采购承诺，背景是英伟达部分产品供给受限。尚不能当作已发货量。",
+        "date": "2026-12-22",
+        "source": "路透社，12月23日更新",
+        "url": "https://www.reuters.com/world/china/intel-wins-major-china-ai-chip-commitments-nvidia-falters-2026-12-22/",
         "players": [
-          "Anthropic",
+          "英特尔",
           "英伟达"
         ],
-        "thesis": "应跟踪实际放款、交付和利用率；融资规模本身不能预测本季度芯片收入。"
+        "layer": "推理加速器",
+        "thesis": "跟踪承诺转为交付的比例和客户实际部署规模，区分临时替代与持续的份额增长。"
       },
       {
-        "title": "美光拟投资250亿美元扩充高带宽内存封装",
-        "summary": "美光公布纽约州马西项目，预计2031年开始生产。投资针对高带宽内存先进封装，属于多年建设计划。",
-        "date": "2026-12-17",
-        "source": "路透社",
-        "url": "https://www.reuters.com/technology/micron-plans-25-billion-us-chip-packaging-site-new-york-2026-12-17/",
-        "layer": "高带宽内存与先进封装",
+        "title": "芬兰数据中心落实 110 千伏供电工程",
+        "summary": "Eltel 获得 atNorth 萨洛园区的变电站和接电工程合同，金额约 4,700 万欧元，折合约 5,019 万美元。",
+        "date": "2026-12-23",
+        "source": "Eltel 公告；欧洲央行当日参考汇率 1 欧元兑 1.0678 美元",
+        "url": "https://storage.mfn.se/04be0f07-5b1d-4b68-a812-35ebb397cb07/eltel-awarded-eur-47-million-contract-for-power-infrastructure-at-atnorths-new-data-center-in-finland.pdf#page=1",
         "players": [
-          "美光"
+          "Eltel",
+          "atNorth"
         ],
-        "thesis": "封装扩产需要经过建设、设备进场和客户验证，近期供给与远期规划要分开看。"
+        "layer": "变电站与电网接入",
+        "thesis": "变电和接网合同把园区计划落实到具体支出。后续关键节点是送电和机架上架，不能把整座园区都算成已上线容量。"
       }
     ],
-    "takeaway": "企业购买的席位和实际消耗的算力可以走出不同趋势。先看有多少客户长期跨过高用量门槛，再看每个成功任务的推理开销；判断硬件需求时，分开记录融资意向、已下订单与投产时间。",
-    "week_of": "2026-12-19",
-    "generated_at": "2026-12-19 07:20 UTC",
+    "takeaway": "我更看重任务量与交付进度。模型单位价格持平时，先看每个任务要调用多少次、由多少人复核，才能估算推理需求。硬件端优先看已签约的接电项目和后续送电时间，芯片采购意向单独跟踪。",
+    "week_of": "2026-12-26",
+    "generated_at": "2026-12-26 07:21 UTC",
     "model": "subscription-routine"
   },
   "candidates": [
@@ -8423,6 +8448,15 @@
     },
     {
       "date": "2026-12-21",
+      "mARR": 150.43,
+      "aARR": 15.5,
+      "tok": 15873.8,
+      "nM": 17,
+      "nA": 41,
+      "nMrev": 12
+    },
+    {
+      "date": "2026-12-26",
       "mARR": 150.43,
       "aARR": 15.5,
       "tok": 15873.8,
